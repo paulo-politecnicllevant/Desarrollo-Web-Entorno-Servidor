@@ -1,6 +1,3 @@
-Incidències de l'aula, amb JPA - Respuestas
-DWES · 2º DAW · Tema 2
-
 **1. Comparau IncidenciaDaoJpa amb TallerDaoJdbcImpl de 6-jpa , que fa la mateixa feina amb
 JDBC. Què ha desaparegut? Qui ho fa ara?**
 
