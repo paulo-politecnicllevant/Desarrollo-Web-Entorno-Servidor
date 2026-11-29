@@ -1,5 +1,0 @@
-/apps/4-sessions/src/main/java/controlador/LoginServlet.java
-/apps/4-sessions/src/main/java/controlador/LogoutServlet.java
-/apps/4-sessions/src/main/java/controlador/PerfilServlet.java
-/apps/4-sessions/src/main/java/filtre/AutenticacioFilter.java
-/apps/4-sessions/src/main/java/model/Usuaris.java

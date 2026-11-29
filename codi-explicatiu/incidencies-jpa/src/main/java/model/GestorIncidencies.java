@@ -58,4 +58,8 @@ public final class GestorIncidencies {
     public boolean resol(int id) {
         return incidencies.resol(id);
     }
+
+    public List<Incidencia> pendents() {
+        return incidencies.pendents();
+    }
 }

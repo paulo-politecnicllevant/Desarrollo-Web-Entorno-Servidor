@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="3-mvc" />
         <module name="4-sessions" />
+        <module name="incidencies-jpa" />
         <module name="1-servlets" />
         <module name="2-jsp" />
         <module name="jdbcdao" />

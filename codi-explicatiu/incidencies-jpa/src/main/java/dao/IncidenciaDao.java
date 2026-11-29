@@ -10,6 +10,9 @@ public interface IncidenciaDao {
     /** Totes les incidències, ordenades per id. */
     List<Incidencia> totes();
 
+    //Incidencias no resueltas
+    List<Incidencia> pendents();
+
     /** Guarda la incidència, i li posa l'id que ha generat la base de dades. */
     void insereix(Incidencia incidencia);
 

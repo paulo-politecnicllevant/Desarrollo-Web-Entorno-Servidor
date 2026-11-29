@@ -13,21 +13,29 @@ public class IncidenciaDaoJpa implements IncidenciaDao {
 
     @Override
     public List<Incidencia> totes() {
-        throw new UnsupportedOperationException("Falta fer la passa 1");
+        return Persistencia.fabrica().callInTransaction(em ->
+                em.createQuery("SELECT i FROM Incidencia i ORDER BY i.id", Incidencia.class)
+                        .getResultList());
     }
 
     @Override
     public void insereix(Incidencia incidencia) {
-        Persistencia.fabrica().runInTransaction(em -> {
-            if (em.find(Incidencia.class, incidencia.getId()) != null) {
-                throw new IllegalArgumentException("Ya existe un taller con esa id");
-            }
-            em.persist(incidencia);
-        });
+        Persistencia.fabrica().runInTransaction(em -> em.persist(incidencia));
     }
 
     @Override
     public boolean resol(int id) {
-        throw new UnsupportedOperationException("Falta fer la passa 3");
+        return Persistencia.fabrica().callInTransaction(em -> {
+            Incidencia incidencia = em.find(Incidencia.class, id);
+            incidencia.setResolta(true);
+            return true;
+        });
+    }
+
+    @Override
+    public List<Incidencia> pendents() {
+        return Persistencia.fabrica().callInTransaction(em ->
+                em.createQuery("SELECT i FROM Incidencia i WHERE i.resolta = " +
+                                        "false ORDER BY i.id", Incidencia.class).getResultList());
     }
 }

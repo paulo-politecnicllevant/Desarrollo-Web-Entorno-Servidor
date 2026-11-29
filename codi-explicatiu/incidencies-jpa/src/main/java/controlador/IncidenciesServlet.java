@@ -16,7 +16,14 @@ public class IncidenciesServlet extends HttpServlet {
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp)
             throws ServletException, IOException {
-        req.setAttribute("incidencies", GestorIncidencies.instancia().totes());
+        String estat = req.getParameter("estat");
+
+        if ("pendents".equals(estat)) {
+            req.setAttribute("incidencies", GestorIncidencies.instancia().pendents());
+        } else {
+            req.setAttribute("incidencies", GestorIncidencies.instancia().totes());
+        }
+
         req.getRequestDispatcher("/WEB-INF/vistes/llista.jsp").forward(req, resp);
     }
 }
