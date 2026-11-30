@@ -5,33 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Actividad de creación de formulario de login">
-      <change afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/respuestas.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/HolaSpringApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/controller/CarController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/controller/HolaController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/model/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hola-spring/src/test/java/com/example/hola_spring/HolaSpringApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/1-servlets/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/1-servlets/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/1-servlets/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/1-servlets/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/2-jsp/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/2-jsp/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/2-jsp/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/2-jsp/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mvc/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mvc/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mvc/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mvc/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/4-sessions/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/4-sessions/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/4-sessions/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/4-sessions/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/5-jdbc/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/5-jdbc/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/5-jdbc/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/5-jdbc/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/6-jpa/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/6-jpa/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/6-jpa/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/6-jpa/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/controlador/IncidenciesServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/controlador/IncidenciesServlet.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/dao/IncidenciaDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/dao/IncidenciaDao.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/dao/jpa/IncidenciaDaoJpa.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/dao/jpa/IncidenciaDaoJpa.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/model/GestorIncidencies.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/src/main/java/model/GestorIncidencies.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/aula-jpa.war" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/aula-jpa.war" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/aula-jpa/WEB-INF/classes/dao/jpa/IncidenciaDaoJpa.class" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/aula-jpa/WEB-INF/classes/dao/jpa/IncidenciaDaoJpa.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/aula-jpa/WEB-INF/classes/model/Incidencia.class" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/aula-jpa/WEB-INF/classes/model/Incidencia.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/classes/dao/jpa/IncidenciaDaoJpa.class" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/classes/dao/jpa/IncidenciaDaoJpa.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/classes/model/Incidencia.class" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/classes/model/Incidencia.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/dependency/.pom" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/incidencies-jpa/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/jdbcdao/target/dependency/.pom" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/jdbcdao/target/dependency/.pom" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -57,18 +46,77 @@
     &quot;assignee&quot;: &quot;paulo-politecnicllevant&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/paulo-politecnicllevant/Desarrollo-Web-Entorno-Servidor.git&quot;,
-    &quot;accountId&quot;: &quot;a03c99c2-c53a-4d89-bf97-a37bf919d33c&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/paulo-politecnicllevant/Desarrollo-Web-Wntorno-Servidor.git",
+    "accountId": "28c5d1ce-c9b4-4984-9f06-8aaa2a692b02"
   }
-}</component>
+}]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
         <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
       </MavenGeneralSettings>
     </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000031856076028" />
+      <entry key="MS500" value="1.0803048091981693" />
+      <entry key="S2" value="1.8093993202777137" />
+      <entry key="S5" value="2.6849695681866765" />
+      <entry key="S10" value="3.2291249542035247" />
+      <entry key="S30" value="3.7123766186222467" />
+      <entry key="S60" value="3.8830147986421526" />
+      <entry key="M2" value="4.508092144513307" />
+      <entry key="M5" value="8.934146351916606" />
+      <entry key="M10" value="16.41495907993632" />
+      <entry key="M15" value="21.422094585755957" />
+      <entry key="M30" value="28.8469968742144" />
+      <entry key="H1" value="33.85029855606635" />
+      <entry key="H2" value="36.765623612837665" />
+      <entry key="H4" value="38.34069293109083" />
+      <entry key="D1" value="39.71739842515243" />
+      <entry key="W1" value="39.95947748330315" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.6065731346207887E-28" />
+      <entry key="MS500" value="2.761722893485182E-6" />
+      <entry key="S2" value="0.04076571134780383" />
+      <entry key="S5" value="0.2780468696546937" />
+      <entry key="S10" value="0.5273014978704461" />
+      <entry key="S30" value="0.8080897909450355" />
+      <entry key="S60" value="0.9238537298625171" />
+      <entry key="M2" value="1.2885609684889376" />
+      <entry key="M5" value="3.27943903310143" />
+      <entry key="M10" value="6.250164264828864" />
+      <entry key="M15" value="8.155242246591117" />
+      <entry key="M30" value="10.921487975471862" />
+      <entry key="H1" value="12.759931752387432" />
+      <entry key="H2" value="13.824206417268462" />
+      <entry key="H4" value="14.397397835131333" />
+      <entry key="D1" value="14.897455309420085" />
+      <entry key="W1" value="14.985298140871043" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0028201879218693955" />
+      <entry key="MS500" value="0.3363220740655859" />
+      <entry key="S2" value="1.4157606917548176" />
+      <entry key="S5" value="2.6670157708163944" />
+      <entry key="S10" value="3.560162550597275" />
+      <entry key="S30" value="4.438400552545331" />
+      <entry key="S60" value="4.762713118887028" />
+      <entry key="M2" value="5.770192953532925" />
+      <entry key="M5" value="12.192055631768685" />
+      <entry key="M10" value="22.64508416677545" />
+      <entry key="M15" value="29.559785496513587" />
+      <entry key="M30" value="39.756571673104006" />
+      <entry key="H1" value="46.603208693576256" />
+      <entry key="H2" value="50.586007702296556" />
+      <entry key="H4" value="52.73609527717335" />
+      <entry key="D1" value="54.614508853225864" />
+      <entry key="W1" value="54.94472604623021" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 4,
@@ -95,12 +143,17 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.HolaSpringApplication.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "Jakarta__EE",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor/codi-explicatiu",
+    "last_opened_file_path": "/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor",
+    "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
@@ -109,6 +162,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/codi-explicatiu/jdbcdao/src/main/java/org/example/jdbcdao/model" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
@@ -118,7 +172,7 @@
       <recent name="org.example.jdbcdao.filtre" />
     </key>
   </component>
-  <component name="RunManager" selected="Docker.base/compose.yaml.tomcat: Compose Deployment">
+  <component name="RunManager" selected="Spring Boot.HolaSpringApplication">
     <configuration default="true" type="JetRunConfigurationType">
       <module name="Desarrollo Entorno Servidor" />
       <method v="2">
@@ -129,6 +183,14 @@
       <module name="Desarrollo Entorno Servidor" />
       <option name="filePath" />
       <method v="2" />
+    </configuration>
+    <configuration name="HolaSpringApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="hola-spring" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.hola_spring.HolaSpringApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
     <configuration default="true" type="docker-deploy" factoryName="docker-compose.yml" temporary="true">
       <deployment type="docker-compose.yml">

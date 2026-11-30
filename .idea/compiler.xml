@@ -10,6 +10,7 @@
         <module name="4-sessions" />
         <module name="incidencies-jpa" />
         <module name="1-servlets" />
+        <module name="hola-spring" />
         <module name="2-jsp" />
         <module name="jdbcdao" />
         <module name="6-jpa" />
@@ -24,5 +25,10 @@
       <module name="practica-son-ametler (3)" target="17" />
       <module name="practica-son-ametler (4)" target="17" />
     </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="hola-spring" options="-parameters" />
+    </option>
   </component>
 </project>
