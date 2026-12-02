@@ -16,6 +16,15 @@
         <module name="6-jpa" />
         <module name="5-jdbc" />
       </profile>
+      <profile name="Annotation profile for ejercicio-material-inicio" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
+        </processorPath>
+        <module name="ejercicio-material-inicio" />
+      </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
       <module name="Herencia-Vehiculos" target="25" />
@@ -28,6 +37,7 @@
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="ejercicio-material-inicio" options="-parameters" />
       <module name="hola-spring" options="-parameters" />
     </option>
   </component>

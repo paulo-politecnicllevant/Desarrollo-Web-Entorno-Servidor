@@ -4,19 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Actividad de creación de formulario de login">
-      <change afterPath="$PROJECT_DIR$/hola-spring/.gitattributes" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/mvnw" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/mvnw.cmd" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/HolaSpringApplication.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/controller/CarController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/controller/HolaController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/java/com/example/hola_spring/model/Car.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/src/main/resources/application.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/hola-spring/src/test/java/com/example/hola_spring/HolaSpringApplicationTests.java" afterDir="false" />
+    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Teoria Spring">
+      <change afterPath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/controller/EquipController.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
@@ -46,11 +35,14 @@
     &quot;assignee&quot;: &quot;paulo-politecnicllevant&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/paulo-politecnicllevant/Desarrollo-Web-Wntorno-Servidor.git",
-    "accountId": "28c5d1ce-c9b4-4984-9f06-8aaa2a692b02"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/paulo-politecnicllevant/Desarrollo-Web-Wntorno-Servidor.git&quot;,
+    &quot;accountId&quot;: &quot;28c5d1ce-c9b4-4984-9f06-8aaa2a692b02&quot;
   }
+}</component>
+  <component name="HttpClientOnboardingState"><![CDATA[{
+  "isOnboardingCommentShown": true
 }]]></component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -61,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000031856076028" />
-      <entry key="MS500" value="1.0803048091981693" />
-      <entry key="S2" value="1.8093993202777137" />
-      <entry key="S5" value="2.6849695681866765" />
-      <entry key="S10" value="3.2291249542035247" />
-      <entry key="S30" value="3.7123766186222467" />
-      <entry key="S60" value="3.8830147986421526" />
-      <entry key="M2" value="4.508092144513307" />
-      <entry key="M5" value="8.934146351916606" />
-      <entry key="M10" value="16.41495907993632" />
-      <entry key="M15" value="21.422094585755957" />
-      <entry key="M30" value="28.8469968742144" />
-      <entry key="H1" value="33.85029855606635" />
-      <entry key="H2" value="36.765623612837665" />
-      <entry key="H4" value="38.34069293109083" />
-      <entry key="D1" value="39.71739842515243" />
-      <entry key="W1" value="39.95947748330315" />
+      <entry key="MS100" value="2.9296101815363044E-27" />
+      <entry key="MS500" value="8.076944770594164E-6" />
+      <entry key="S2" value="0.08937022278995335" />
+      <entry key="S5" value="0.5893339044330572" />
+      <entry key="S10" value="1.1916544932236164" />
+      <entry key="S30" value="2.297674983638626" />
+      <entry key="S60" value="3.1224166953686305" />
+      <entry key="M2" value="4.459150292110214" />
+      <entry key="M5" value="7.364212277084266" />
+      <entry key="M10" value="11.7509142428318" />
+      <entry key="M15" value="17.059259170289096" />
+      <entry key="M30" value="31.76254518030258" />
+      <entry key="H1" value="48.57130112436147" />
+      <entry key="H2" value="61.78790625821693" />
+      <entry key="H4" value="70.15709717662355" />
+      <entry key="D1" value="78.24588011961444" />
+      <entry key="W1" value="79.74646761991777" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.6065731346207887E-28" />
-      <entry key="MS500" value="2.761722893485182E-6" />
-      <entry key="S2" value="0.04076571134780383" />
-      <entry key="S5" value="0.2780468696546937" />
-      <entry key="S10" value="0.5273014978704461" />
-      <entry key="S30" value="0.8080897909450355" />
-      <entry key="S60" value="0.9238537298625171" />
-      <entry key="M2" value="1.2885609684889376" />
-      <entry key="M5" value="3.27943903310143" />
-      <entry key="M10" value="6.250164264828864" />
-      <entry key="M15" value="8.155242246591117" />
-      <entry key="M30" value="10.921487975471862" />
-      <entry key="H1" value="12.759931752387432" />
-      <entry key="H2" value="13.824206417268462" />
-      <entry key="H4" value="14.397397835131333" />
-      <entry key="D1" value="14.897455309420085" />
-      <entry key="W1" value="14.985298140871043" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000781700293" />
+      <entry key="S2" value="1.019685796451185" />
+      <entry key="S5" value="1.3372328080252651" />
+      <entry key="S10" value="2.1745554026430427" />
+      <entry key="S30" value="5.222014610166157" />
+      <entry key="S60" value="7.916470670764857" />
+      <entry key="M2" value="11.322791057940124" />
+      <entry key="M5" value="17.444807823113198" />
+      <entry key="M10" value="22.415075997224196" />
+      <entry key="M15" value="25.820758083735594" />
+      <entry key="M30" value="32.9702311545626" />
+      <entry key="H1" value="40.20224847334659" />
+      <entry key="H2" value="45.654674294337816" />
+      <entry key="H4" value="49.048807402240776" />
+      <entry key="D1" value="52.298580064148744" />
+      <entry key="W1" value="52.898687025240065" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0028201879218693955" />
-      <entry key="MS500" value="0.3363220740655859" />
-      <entry key="S2" value="1.4157606917548176" />
-      <entry key="S5" value="2.6670157708163944" />
-      <entry key="S10" value="3.560162550597275" />
-      <entry key="S30" value="4.438400552545331" />
-      <entry key="S60" value="4.762713118887028" />
-      <entry key="M2" value="5.770192953532925" />
-      <entry key="M5" value="12.192055631768685" />
-      <entry key="M10" value="22.64508416677545" />
-      <entry key="M15" value="29.559785496513587" />
-      <entry key="M30" value="39.756571673104006" />
-      <entry key="H1" value="46.603208693576256" />
-      <entry key="H2" value="50.586007702296556" />
-      <entry key="H4" value="52.73609527717335" />
-      <entry key="D1" value="54.614508853225864" />
-      <entry key="W1" value="54.94472604623021" />
+      <entry key="MS100" value="0.011759740214148964" />
+      <entry key="MS500" value="0.4112287858478164" />
+      <entry key="S2" value="0.8839908340983683" />
+      <entry key="S5" value="1.7425354107047535" />
+      <entry key="S10" value="3.1871193293964963" />
+      <entry key="S30" value="7.335426656503517" />
+      <entry key="S60" value="10.872391730483816" />
+      <entry key="M2" value="15.645954564928543" />
+      <entry key="M5" value="24.716713762443593" />
+      <entry key="M10" value="34.103410979986656" />
+      <entry key="M15" value="42.82987465749044" />
+      <entry key="M30" value="64.69836672093264" />
+      <entry key="H1" value="88.75156635940675" />
+      <entry key="H2" value="107.42979182824497" />
+      <entry key="H4" value="119.19895237805962" />
+      <entry key="D1" value="130.5432126483833" />
+      <entry key="W1" value="132.64497408505943" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -134,15 +126,23 @@
   "keyToString": {
     "Docker.base/compose.yaml.tomcat: Compose Deployment.executor": "Run",
     "Docker.base/compose.yaml: Compose Deployment.executor": "Run",
+    "HTTP Request.peticions | 1. Només els portàtils: 3.executor": "Run",
+    "HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor": "Run",
+    "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
     "Maven.incidencies-jpa [clean].executor": "Run",
     "Maven.incidencies-jpa [package].executor": "Run",
     "Maven.jdbcdao [clean].executor": "Run",
     "Maven.jdbcdao [compile].executor": "Run",
     "Maven.jdbcdao [install].executor": "Run",
     "Maven.jdbcdao [package].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.EjercicioMaterialInicioApplication.executor": "Run",
     "Spring Boot.HolaSpringApplication.executor": "Run",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "Jakarta__EE",
@@ -166,13 +166,45 @@
       <recent name="$PROJECT_DIR$/codi-explicatiu/jdbcdao/src/main/java/org/example/jdbcdao/model" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/ejercicio-material-inicio" />
+      <recent name="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio" />
       <recent name="$PROJECT_DIR$/codi-explicatiu/jdbcdao/src/main/webapp/WEB-INF" />
     </key>
     <key name="CopyClassDialog.RECENTS_KEY">
       <recent name="org.example.jdbcdao.filtre" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.HolaSpringApplication">
+  <component name="RunDashboard">
+    <option name="configurationStatuses">
+      <map>
+        <entry key="HttpClient.HttpRequestRunConfigurationType">
+          <value>
+            <map>
+              <entry key="peticions | 1. Només els portàtils: 3" value="STOPPED" />
+              <entry key="peticions | 1. Un tipus que no hi és: un array buit, i un 200" value="STOPPED" />
+              <entry key="peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició." value="STOPPED" />
+            </map>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="RunManager" selected="Spring Boot.EjercicioMaterialInicioApplication">
+    <configuration name="peticions | 1. Només els portàtils: 3" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" executionIdentifier="1. Només els portàtils: 3" index="2" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="peticions | 1. Un tipus que no hi és: un array buit, i un 200" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" executionIdentifier="1. Un tipus que no hi és: un array buit, i un 200" index="3" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="peticions | 2. Un equip" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" executionIdentifier="2. Un equip" index="4" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="peticions | 2. Un que no existeix: 404, sense cos" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" executionIdentifier="2. Un que no existeix: 404, sense cos" index="5" runType="Run single request">
+      <method v="2" />
+    </configuration>
+    <configuration name="peticions | 3. Ampliació: els disponibles, 4" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" executionIdentifier="3. Ampliació: els disponibles, 4" index="6" runType="Run single request">
+      <method v="2" />
+    </configuration>
     <configuration default="true" type="JetRunConfigurationType">
       <module name="Desarrollo Entorno Servidor" />
       <method v="2">
@@ -183,6 +215,14 @@
       <module name="Desarrollo Entorno Servidor" />
       <option name="filePath" />
       <method v="2" />
+    </configuration>
+    <configuration name="EjercicioMaterialInicioApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="ejercicio-material-inicio" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.ejerciciomaterialinicio.EjercicioMaterialInicioApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
     </configuration>
     <configuration name="HolaSpringApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
@@ -198,39 +238,21 @@
       </deployment>
       <method v="2" />
     </configuration>
-    <configuration name="base/compose.yaml: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
-      <deployment type="docker-compose.yml">
-        <settings>
-          <option name="sourceFilePath" value="base/base/compose.yaml" />
-        </settings>
-      </deployment>
-      <method v="2" />
-    </configuration>
-    <configuration name="base/compose.yaml.tomcat: Compose Deployment" type="docker-deploy" factoryName="docker-compose.yml" temporary="true" server-name="Docker">
-      <deployment type="docker-compose.yml">
-        <settings>
-          <option name="services">
-            <list>
-              <option value="tomcat" />
-            </list>
-          </option>
-          <option name="sourceFilePath" value="base/base/compose.yaml" />
-        </settings>
-      </deployment>
-      <method v="2" />
-    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Docker.base/compose.yaml.tomcat: Compose Deployment" />
-        <item itemvalue="Docker.base/compose.yaml: Compose Deployment" />
+        <item itemvalue="HTTP Request.peticions | 3. Ampliació: els disponibles, 4" />
+        <item itemvalue="HTTP Request.peticions | 2. Un que no existeix: 404, sense cos" />
+        <item itemvalue="HTTP Request.peticions | 2. Un equip" />
+        <item itemvalue="HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200" />
+        <item itemvalue="HTTP Request.peticions | 1. Només els portàtils: 3" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.200" />
       </set>
     </attachedChunks>
   </component>
@@ -251,6 +273,7 @@
     <MESSAGE value="Base prueba de Jakarta EE" />
     <MESSAGE value="Código del formulario de creación de talleres" />
     <MESSAGE value="Actividad de creación de formulario de login" />
-    <option name="LAST_COMMIT_MESSAGE" value="Actividad de creación de formulario de login" />
+    <MESSAGE value="Teoria Spring" />
+    <option name="LAST_COMMIT_MESSAGE" value="Teoria Spring" />
   </component>
 </project>
