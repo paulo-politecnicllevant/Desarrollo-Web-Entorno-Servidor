@@ -1,12 +1,12 @@
 package com.example.hola_spring.model;
 
 public class Car {
-    private String model;
     private int wheels;
+    private String model;
 
-    public Car(String model, int wheels) {
-        this.model = model;
+    public Car(int wheels, String model) {
         this.wheels = wheels;
+        this.model = model;
     }
 
     public String getModel() {
