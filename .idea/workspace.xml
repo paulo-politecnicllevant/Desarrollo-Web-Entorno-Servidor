@@ -4,12 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Teoria Spring">
-      <change afterPath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/controller/EquipController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Actividad material-inicio">
+      <change afterPath="$PROJECT_DIR$/ejercicio-material-inicio/respuestas.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/model/GestorMaterial.java" beforeDir="false" afterPath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/model/GestorMaterial.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,61 +51,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.9296101815363044E-27" />
-      <entry key="MS500" value="8.076944770594164E-6" />
-      <entry key="S2" value="0.08937022278995335" />
-      <entry key="S5" value="0.5893339044330572" />
-      <entry key="S10" value="1.1916544932236164" />
-      <entry key="S30" value="2.297674983638626" />
-      <entry key="S60" value="3.1224166953686305" />
-      <entry key="M2" value="4.459150292110214" />
-      <entry key="M5" value="7.364212277084266" />
-      <entry key="M10" value="11.7509142428318" />
-      <entry key="M15" value="17.059259170289096" />
-      <entry key="M30" value="31.76254518030258" />
-      <entry key="H1" value="48.57130112436147" />
-      <entry key="H2" value="61.78790625821693" />
-      <entry key="H4" value="70.15709717662355" />
-      <entry key="D1" value="78.24588011961444" />
-      <entry key="W1" value="79.74646761991777" />
+      <entry key="MS100" value="1.0011218265583017" />
+      <entry key="MS500" value="1.2917987729322926" />
+      <entry key="S2" value="2.143844508389122" />
+      <entry key="S5" value="2.5877865122201262" />
+      <entry key="S10" value="2.8317924703414254" />
+      <entry key="S30" value="7.900983474961632" />
+      <entry key="S60" value="20.178172246512002" />
+      <entry key="M2" value="36.30468138663107" />
+      <entry key="M5" value="55.84872620847058" />
+      <entry key="M10" value="68.57441099810617" />
+      <entry key="M15" value="76.79977214664115" />
+      <entry key="M30" value="94.90859958987178" />
+      <entry key="H1" value="114.97541766451671" />
+      <entry key="H2" value="131.1177343704645" />
+      <entry key="H4" value="141.54189903708948" />
+      <entry key="D1" value="151.764455285623" />
+      <entry key="W1" value="153.6764788948189" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000781700293" />
-      <entry key="S2" value="1.019685796451185" />
-      <entry key="S5" value="1.3372328080252651" />
-      <entry key="S10" value="2.1745554026430427" />
-      <entry key="S30" value="5.222014610166157" />
-      <entry key="S60" value="7.916470670764857" />
-      <entry key="M2" value="11.322791057940124" />
-      <entry key="M5" value="17.444807823113198" />
-      <entry key="M10" value="22.415075997224196" />
-      <entry key="M15" value="25.820758083735594" />
-      <entry key="M30" value="32.9702311545626" />
-      <entry key="H1" value="40.20224847334659" />
-      <entry key="H2" value="45.654674294337816" />
-      <entry key="H4" value="49.048807402240776" />
-      <entry key="D1" value="52.298580064148744" />
-      <entry key="W1" value="52.898687025240065" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.0E-323" />
+      <entry key="S2" value="2.291314806511849E-81" />
+      <entry key="S5" value="5.546707413286214E-33" />
+      <entry key="S10" value="7.472330025009527E-17" />
+      <entry key="S30" value="6.736977937160951E-6" />
+      <entry key="S60" value="0.007561071216869711" />
+      <entry key="M2" value="0.34400651970490215" />
+      <entry key="M5" value="4.365573467193829" />
+      <entry key="M10" value="11.372831437119634" />
+      <entry key="M15" value="16.564816003361315" />
+      <entry key="M30" value="26.68830318796652" />
+      <entry key="H1" value="36.516515608235515" />
+      <entry key="H2" value="43.920553563599384" />
+      <entry key="H4" value="48.55982501699128" />
+      <entry key="D1" value="53.03091572298085" />
+      <entry key="W1" value="53.85993400494762" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.011759740214148964" />
-      <entry key="MS500" value="0.4112287858478164" />
-      <entry key="S2" value="0.8839908340983683" />
-      <entry key="S5" value="1.7425354107047535" />
-      <entry key="S10" value="3.1871193293964963" />
-      <entry key="S30" value="7.335426656503517" />
-      <entry key="S60" value="10.872391730483816" />
-      <entry key="M2" value="15.645954564928543" />
-      <entry key="M5" value="24.716713762443593" />
-      <entry key="M10" value="34.103410979986656" />
-      <entry key="M15" value="42.82987465749044" />
-      <entry key="M30" value="64.69836672093264" />
-      <entry key="H1" value="88.75156635940675" />
-      <entry key="H2" value="107.42979182824497" />
-      <entry key="H4" value="119.19895237805962" />
-      <entry key="D1" value="130.5432126483833" />
-      <entry key="W1" value="132.64497408505943" />
+      <entry key="MS100" value="0.9737460975643563" />
+      <entry key="MS500" value="1.2846553436098285" />
+      <entry key="S2" value="2.140874567917527" />
+      <entry key="S5" value="2.5863519322976924" />
+      <entry key="S10" value="2.8310060462388535" />
+      <entry key="S30" value="7.900202354309318" />
+      <entry key="S60" value="20.184463103765236" />
+      <entry key="M2" value="36.64285825995581" />
+      <entry key="M5" value="60.188754940305316" />
+      <entry key="M10" value="79.91346728363452" />
+      <entry key="M15" value="93.33084522280988" />
+      <entry key="M30" value="121.56815556940592" />
+      <entry key="H1" value="151.47149604257223" />
+      <entry key="H2" value="175.025745057015" />
+      <entry key="H4" value="190.09471991698297" />
+      <entry key="D1" value="204.79408561577839" />
+      <entry key="W1" value="207.5362261415476" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -128,6 +126,9 @@
     "Docker.base/compose.yaml: Compose Deployment.executor": "Run",
     "HTTP Request.peticions | 1. Només els portàtils: 3.executor": "Run",
     "HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor": "Run",
+    "HTTP Request.peticions | 2. Un equip.executor": "Run",
+    "HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor": "Run",
+    "HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor": "Run",
     "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
     "Maven.incidencies-jpa [clean].executor": "Run",
     "Maven.incidencies-jpa [package].executor": "Run",
@@ -182,7 +183,9 @@
             <map>
               <entry key="peticions | 1. Només els portàtils: 3" value="STOPPED" />
               <entry key="peticions | 1. Un tipus que no hi és: un array buit, i un 200" value="STOPPED" />
-              <entry key="peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició." value="STOPPED" />
+              <entry key="peticions | 2. Un equip" value="STOPPED" />
+              <entry key="peticions | 2. Un que no existeix: 404, sense cos" value="STOPPED" />
+              <entry key="peticions | 3. Ampliació: els disponibles, 4" value="STOPPED" />
             </map>
           </value>
         </entry>
@@ -274,6 +277,7 @@
     <MESSAGE value="Código del formulario de creación de talleres" />
     <MESSAGE value="Actividad de creación de formulario de login" />
     <MESSAGE value="Teoria Spring" />
-    <option name="LAST_COMMIT_MESSAGE" value="Teoria Spring" />
+    <MESSAGE value="Actividad material-inicio" />
+    <option name="LAST_COMMIT_MESSAGE" value="Actividad material-inicio" />
   </component>
 </project>
