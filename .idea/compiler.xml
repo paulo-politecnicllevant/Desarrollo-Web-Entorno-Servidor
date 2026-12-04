@@ -9,6 +9,7 @@
         <module name="2-crud" />
         <module name="3-mvc" />
         <module name="4-sessions" />
+        <module name="material" />
         <module name="incidencies-jpa" />
         <module name="1-servlets" />
         <module name="hola-spring" />
@@ -44,6 +45,7 @@
       <module name="2-crud" options="-parameters" />
       <module name="ejercicio-material-inicio" options="-parameters" />
       <module name="hola-spring" options="-parameters" />
+      <module name="material" options="-parameters" />
     </option>
   </component>
 </project>
