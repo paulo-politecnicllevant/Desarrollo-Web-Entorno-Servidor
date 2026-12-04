@@ -1,0 +1,76 @@
+### Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició.
+### Executau-les en ordre: cada una du un comentari amb el que ha de passar.
+### Les dades són a memòria: si reiniciau l'aplicació (Ctrl+F9), tornen les tres tasques de l'inici.
+
+### Totes les tasques: 200
+GET http://localhost:8080/api/tasques
+
+### Crear-ne una: 201, i la capçalera Location diu on és
+POST http://localhost:8080/api/tasques
+Content-Type: application/json
+
+{
+  "titol": "Fer l'activitat",
+  "feta": false,
+  "dataLimit": "2027-01-20"
+}
+
+### La nova, a la URL de Location: 200
+GET http://localhost:8080/api/tasques/4
+
+### Modificar-la: 200. PUT envia la tasca sencera
+PUT http://localhost:8080/api/tasques/4
+Content-Type: application/json
+
+{
+  "titol": "Fer l'activitat",
+  "feta": true,
+  "dataLimit": "2027-01-20"
+}
+
+### Un PUT que només du "feta": el títol i la data queden a null
+PUT http://localhost:8080/api/tasques/4
+Content-Type: application/json
+
+{ "feta": true }
+
+### Modificar-ne una que no existeix: 404
+PUT http://localhost:8080/api/tasques/99
+Content-Type: application/json
+
+{ "titol": "No hi és", "feta": false }
+
+### Esborrar-la: 204. Executau-la dues vegades: la segona, 404
+DELETE http://localhost:8080/api/tasques/4
+
+### Quan la petició no és bona ###
+
+### JSON mal escrit: 400
+POST http://localhost:8080/api/tasques
+Content-Type: application/json
+
+{ "titol": "Sense tancar"
+
+### Sense dir que és JSON: 415
+POST http://localhost:8080/api/tasques
+Content-Type: text/plain
+
+Una tasca
+
+### Un verb que no hi és: 405, i la capçalera Allow diu quins n'hi ha
+PATCH http://localhost:8080/api/tasques/1
+Content-Type: application/json
+
+{ "feta": true }
+
+### Un JSON buit: 201! Una tasca sense títol. Ho arreglarem a la passa 5, la validació
+POST http://localhost:8080/api/tasques
+Content-Type: application/json
+
+{}
+
+### El client envia un id: el servidor l'ignora (PROVA 3)
+POST http://localhost:8080/api/tasques
+Content-Type: application/json
+
+{ "id": 1, "titol": "Trepitjada", "feta": false }

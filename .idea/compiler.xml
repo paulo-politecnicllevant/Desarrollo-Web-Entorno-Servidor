@@ -6,6 +6,7 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="2-crud" />
         <module name="3-mvc" />
         <module name="4-sessions" />
         <module name="incidencies-jpa" />
@@ -40,6 +41,7 @@
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="1-spring-boot" options="-parameters" />
+      <module name="2-crud" options="-parameters" />
       <module name="ejercicio-material-inicio" options="-parameters" />
       <module name="hola-spring" options="-parameters" />
     </option>

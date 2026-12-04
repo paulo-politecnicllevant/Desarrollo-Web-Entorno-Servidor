@@ -4,6 +4,7 @@ import com.example.hola_spring.model.Car;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
 import java.net.URI;
 import java.net.URISyntaxException;
@@ -35,5 +36,19 @@ public class CarController {
         //return ResponseEntity.status(HttpStatus.NOT_FOUND).body("Recurso no encontrado");
         //return ResponseEntity.status(HttpStatus.CREATED).body("Nuevo alumno creaod correctamente");
         return ResponseEntity.created(new URI("/wfwfwef")).build();
+    }
+
+    @PostMapping()
+    public ResponseEntity<Car> nou(@RequestBody Car car){
+        System.out.println(car);
+
+        //guarda cars dins BBDD
+        Car newCar = car;
+        newCar.setId(8);
+
+        URI uriNewCar = ServletUriComponentsBuilder.fromCurrentRequest()
+                .path("/{id}").build().toUri();
+
+        return ResponseEntity.created(uriNewCar).body(newCar);
     }
 }

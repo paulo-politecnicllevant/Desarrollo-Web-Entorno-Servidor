@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Nuevo ejemplo">
+    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="teoria">
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
@@ -54,61 +54,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000000002075" />
-      <entry key="MS500" value="1.0046072843489664" />
-      <entry key="S2" value="1.2869433857090278" />
-      <entry key="S5" value="1.8761148441945692" />
-      <entry key="S10" value="2.5182654712159316" />
-      <entry key="S30" value="3.6472014047275705" />
-      <entry key="S60" value="4.482511448801176" />
-      <entry key="M2" value="6.204500479864161" />
-      <entry key="M5" value="14.401122300135306" />
-      <entry key="M10" value="36.60278749446341" />
-      <entry key="M15" value="58.015673507990385" />
-      <entry key="M30" value="102.84714881528632" />
-      <entry key="H1" value="147.62534126624573" />
-      <entry key="H2" value="182.4970271179307" />
-      <entry key="H4" value="204.97399667811308" />
-      <entry key="D1" value="227.13156567984228" />
-      <entry key="W1" value="231.29487794634554" />
+      <entry key="MS100" value="1.9370045331062496E-225" />
+      <entry key="MS500" value="1.7751616440639045E-45" />
+      <entry key="S2" value="1.3016492302977834E-11" />
+      <entry key="S5" value="8.399512658984384E-5" />
+      <entry key="S10" value="0.015821437335924723" />
+      <entry key="S30" value="0.5237841103257475" />
+      <entry key="S60" value="1.4188023345840883" />
+      <entry key="M2" value="3.7943779632188104" />
+      <entry key="M5" value="12.036480332085025" />
+      <entry key="M10" value="23.575150511393833" />
+      <entry key="M15" value="36.63672035233226" />
+      <entry key="M30" value="77.2591933460429" />
+      <entry key="H1" value="133.10470188050883" />
+      <entry key="H2" value="184.5629155438037" />
+      <entry key="H4" value="220.75030089338782" />
+      <entry key="D1" value="258.4613436050767" />
+      <entry key="W1" value="265.75785005825884" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="8.778574309256587E-28" />
-      <entry key="MS500" value="3.894071935066338E-6" />
-      <entry key="S2" value="0.05898349906862309" />
-      <entry key="S5" value="0.5648944956853938" />
-      <entry key="S10" value="1.4159265887516073" />
-      <entry key="S30" value="3.370595093830561" />
-      <entry key="S60" value="4.804834616124313" />
-      <entry key="M2" value="6.8765285908454805" />
-      <entry key="M5" value="10.991187636245801" />
-      <entry key="M10" value="16.288795778589535" />
-      <entry key="M15" value="21.331463301158433" />
-      <entry key="M30" value="33.63929066663932" />
-      <entry key="H1" value="47.7953489814399" />
-      <entry key="H2" value="59.59051692018719" />
-      <entry key="H4" value="67.42001520136414" />
-      <entry key="D1" value="75.26308423619402" />
-      <entry key="W1" value="76.74815785692478" />
+      <entry key="MS100" value="1.000000332532803" />
+      <entry key="MS500" value="1.050625217102003" />
+      <entry key="S2" value="1.4743421575737239" />
+      <entry key="S5" value="1.742082165711373" />
+      <entry key="S10" value="1.86654049212317" />
+      <entry key="S30" value="2.1261267948820954" />
+      <entry key="S60" value="2.5330621099254307" />
+      <entry key="M2" value="3.9267310041953967" />
+      <entry key="M5" value="8.452485874894961" />
+      <entry key="M10" value="13.875918453866232" />
+      <entry key="M15" value="18.761344871998162" />
+      <entry key="M30" value="32.13540539359707" />
+      <entry key="H1" value="50.39855633370489" />
+      <entry key="H2" value="67.6568224329357" />
+      <entry key="H4" value="80.00855909798692" />
+      <entry key="D1" value="93.03245322288464" />
+      <entry key="W1" value="95.56790444841788" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="5.470105163700154E-6" />
-      <entry key="MS500" value="0.08921427602612116" />
-      <entry key="S2" value="0.7579998098285973" />
-      <entry key="S5" value="1.9797555925940218" />
-      <entry key="S10" value="3.5531112336510393" />
-      <entry key="S30" value="6.783948477387456" />
-      <entry key="S60" value="9.12896373915498" />
-      <entry key="M2" value="12.965425010527388" />
-      <entry key="M5" value="25.314303678574632" />
-      <entry key="M10" value="52.83397895038346" />
-      <entry key="M15" value="79.29755814203904" />
-      <entry key="M30" value="136.44777036274724" />
-      <entry key="H1" value="195.39306623513596" />
-      <entry key="H2" value="242.07019835102665" />
-      <entry key="H4" value="272.3841532217705" />
-      <entry key="D1" value="302.3928075628991" />
-      <entry key="W1" value="308.0427672034772" />
+      <entry key="MS100" value="8.10966579435802E-5" />
+      <entry key="MS500" value="0.1622081765811294" />
+      <entry key="S2" value="0.942359882840034" />
+      <entry key="S5" value="1.4607386237331386" />
+      <entry key="S10" value="1.725324432854531" />
+      <entry key="S30" value="2.583327968886953" />
+      <entry key="S60" value="3.9074498964682105" />
+      <entry key="M2" value="7.678954834514439" />
+      <entry key="M5" value="20.441598148675915" />
+      <entry key="M10" value="37.40763812442469" />
+      <entry key="M15" value="55.35741514828982" />
+      <entry key="M30" value="109.35863851754432" />
+      <entry key="H1" value="183.4745720303315" />
+      <entry key="H2" value="252.20027551608558" />
+      <entry key="H4" value="300.74728175613313" />
+      <entry key="D1" value="351.49154074133116" />
+      <entry key="W1" value="361.32542310525434" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -123,49 +123,49 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Docker.base/compose.yaml.tomcat: Compose Deployment.executor": "Run",
-    "Docker.base/compose.yaml: Compose Deployment.executor": "Run",
-    "HTTP Request.peticions | 1. Només els portàtils: 3.executor": "Run",
-    "HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor": "Run",
-    "HTTP Request.peticions | 2. Un equip.executor": "Run",
-    "HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor": "Run",
-    "HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor": "Run",
-    "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
-    "Maven.incidencies-jpa [clean].executor": "Run",
-    "Maven.incidencies-jpa [package].executor": "Run",
-    "Maven.jdbcdao [clean].executor": "Run",
-    "Maven.jdbcdao [compile].executor": "Run",
-    "Maven.jdbcdao [install].executor": "Run",
-    "Maven.jdbcdao [package].executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.EjercicioMaterialInicioApplication.executor": "Run",
-    "Spring Boot.HolaSpringApplication.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "Jakarta__EE",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.41724136",
-    "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Docker.base/compose.yaml.tomcat: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;Docker.base/compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.peticions | 1. Només els portàtils: 3.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.peticions | 2. Un equip.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor&quot;: &quot;Run&quot;,
+    &quot;HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor&quot;: &quot;Run&quot;,
+    &quot;Maven.incidencies-jpa [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.incidencies-jpa [package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.jdbcdao [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.jdbcdao [compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.jdbcdao [install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.jdbcdao [package].executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.EjercicioMaterialInicioApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.HolaSpringApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;Jakarta__EE&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.41724136&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -248,6 +248,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TasquesApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="2-crud" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="tasques.TasquesApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TasquesApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
       <module name="1-spring-boot" />
@@ -301,6 +309,7 @@
     <MESSAGE value="Actividad material-inicio" />
     <MESSAGE value="Actividad material-inicio: respuestas a las preguntas" />
     <MESSAGE value="Nuevo ejemplo" />
-    <option name="LAST_COMMIT_MESSAGE" value="Nuevo ejemplo" />
+    <MESSAGE value="teoria" />
+    <option name="LAST_COMMIT_MESSAGE" value="teoria" />
   </component>
 </project>
