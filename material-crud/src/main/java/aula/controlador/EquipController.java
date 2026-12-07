@@ -78,12 +78,26 @@ public class EquipController {
 
     // ── Si acabau abans: POST i DELETE /api/equips/{codi}/prestec ──
     @PostMapping("/{codi}/prestec")
-    public ResponseEntity<ResultatPrestec> crearPrestec(@PathVariable String codi){
+    public ResponseEntity<Void> crearPrestec(@PathVariable String codi) {
         ResultatPrestec prestec = gestor.presta(codi);
 
-        URI on = ServletUriComponentsBuilder.fromCurrentRequest()
-                .path("/{codi}").buildAndExpand(prestec).toUri();
+        if (prestec == ResultatPrestec.NO_EXISTEIX) {
+            return ResponseEntity.status(404).build();
+        }else if (prestec == ResultatPrestec.JA_ESTAVA) {
+            return ResponseEntity.status(409).build();
+        }
+        return ResponseEntity.status(204).build();
+    }
 
-        return ResponseEntity.created(on).body(prestec);
+    @DeleteMapping("/{codi}/prestec")
+    public ResponseEntity<Void> tornaPrestec(@PathVariable String codi) {
+        ResultatPrestec prestec = gestor.torna(codi);
+
+        if (prestec == ResultatPrestec.NO_EXISTEIX) {
+            return ResponseEntity.status(404).build();
+        }else if (prestec == ResultatPrestec.JA_ESTAVA) {
+            return ResponseEntity.status(409).build();
+        }
+        return ResponseEntity.status(204).build();
     }
 }
