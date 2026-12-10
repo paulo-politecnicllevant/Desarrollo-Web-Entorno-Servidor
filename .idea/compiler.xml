@@ -11,6 +11,7 @@
         <module name="4-sessions" />
         <module name="1-servlets" />
         <module name="3-mysql" />
+        <module name="material (1)" />
         <module name="6-jpa" />
         <module name="5-jdbc" />
         <module name="1-spring-boot" />
@@ -25,6 +26,7 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
+          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
           <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
         </processorPath>
         <module name="ejercicio-material-inicio" />
@@ -47,6 +49,7 @@
       <module name="ejercicio-material-inicio" options="-parameters" />
       <module name="hola-spring" options="-parameters" />
       <module name="material" options="-parameters" />
+      <module name="material (1)" options="-parameters" />
     </option>
   </component>
 </project>
