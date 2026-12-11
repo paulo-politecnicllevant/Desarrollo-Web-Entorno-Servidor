@@ -4,26 +4,77 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Nueva teoría">
-      <change afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/dto/TascaDto.java" afterDir="false" />
+    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="+ teoría dto">
+      <change afterPath="$PROJECT_DIR$/material-dto/src/main/java/aula/dto/EquipDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/material-dto/src/main/java/aula/dto/EquipPeticio.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/material-dto/src/main/java/aula/mapper/EquipMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/controlador/TascaController.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/controlador/TascaController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/model/GestorTasques.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/model/GestorTasques.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/repositori/TascaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/repositori/TascaRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/.gitattributes" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/mvnw" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/mvnw.cmd" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/respuestas.md" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/EjercicioMaterialInicioApplication.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/controller/EquipController.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/model/Equip.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/model/GestorMaterial.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/resources/application.properties" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/test/java/org/example/ejerciciomaterialinicio/EjercicioMaterialInicioApplicationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/._base" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/._.DS_Store" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/._.dockerignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/._.idea" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/._Dockerfile" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/._compose.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/._docker" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/._compila.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/._nou-modul.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/._tomcat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/._vigila.sh" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/tomcat/._context.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/tomcat/._manager.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/__MACOSX/base/docker/tomcat/._tomcat-users.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/.dockerignore" beforeDir="false" afterPath="$PROJECT_DIR$/base/.dockerignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/base/Dockerfile" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/compose.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/base/compose.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/compila.sh" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/compila.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/nou-modul.sh" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/nou-modul.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/tomcat/context.xml" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/tomcat/context.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/tomcat/logging.properties" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/tomcat/logging.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/tomcat/manager.xml" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/tomcat/manager.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/tomcat/tomcat-users.xml" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/tomcat/tomcat-users.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/docker/vigila.sh" beforeDir="false" afterPath="$PROJECT_DIR$/base/docker/vigila.sh" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/.mvn/wrapper/maven-wrapper.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/mvnw" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/mvnw.cmd" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/java/org/example/primer/controller/AlumnesServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/java/org/example/primer/controller/AlumnesServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/java/org/example/primer/controller/HelloServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/java/org/example/primer/controller/HelloServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/java/org/example/primer/controller/InfoServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/java/org/example/primer/controller/InfoServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/java/org/example/primer/controller/ParametresServlet.java" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/java/org/example/primer/controller/ParametresServlet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/java/org/example/primer/model/Inscripcio.java" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/java/org/example/primer/model/Inscripcio.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/webapp/WEB-INF/inscripcions.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/webapp/WEB-INF/inscripcions.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/webapp/WEB-INF/web.xml" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/webapp/formulari.html" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/webapp/formulari.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/webapp/index.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/webapp/index.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/src/main/webapp/inscripcions.jsp" beforeDir="false" afterPath="$PROJECT_DIR$/base/primer/src/main/webapp/inscripcions.jsp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/classes/org/example/primer/controller/AlumnesServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/classes/org/example/primer/controller/HelloServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/classes/org/example/primer/controller/InfoServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/classes/org/example/primer/controller/ParametresServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/classes/org/example/primer/model/Inscripcio.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/maven-archiver/pom.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer.war" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/classes/org/example/primer/AlumnesServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/classes/org/example/primer/HelloServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/classes/org/example/primer/InfoServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/classes/org/example/primer/Inscripcio.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/classes/org/example/primer/ParametresServlet.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/inscripcions.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/lib/jakarta.el-api-5.0.0.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/lib/jakarta.servlet.jsp.jstl-3.0.1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/lib/jakarta.servlet.jsp.jstl-api-3.0.2.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/WEB-INF/web.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/formulari.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/index.jsp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/base/base/primer/target/primer/inscripcions.jsp" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +86,7 @@
       <list>
         <option value="Jsp File" />
         <option value="Class" />
+        <option value="Record" />
       </list>
     </option>
   </component>
@@ -66,61 +118,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.335600164186113E-240" />
-      <entry key="MS500" value="1.5664302756655E-48" />
-      <entry key="S2" value="1.4987016654963237E-12" />
-      <entry key="S5" value="3.282533407299527E-5" />
-      <entry key="S10" value="0.009799502954811006" />
-      <entry key="S30" value="0.5881481805139438" />
-      <entry key="S60" value="2.961784008871428" />
-      <entry key="M2" value="9.40850930363173" />
-      <entry key="M5" value="24.13797084756414" />
-      <entry key="M10" value="41.2592425139849" />
-      <entry key="M15" value="54.966571535662275" />
-      <entry key="M30" value="86.03759237604368" />
-      <entry key="H1" value="137.54907650351305" />
-      <entry key="H2" value="212.55986228187518" />
-      <entry key="H4" value="286.23033789472834" />
-      <entry key="D1" value="383.79512862213807" />
-      <entry key="W1" value="405.2600979185698" />
+      <entry key="MS100" value="4.9929809717909325E-57" />
+      <entry key="MS500" value="5.494886123305141E-12" />
+      <entry key="S2" value="0.0019525564234006108" />
+      <entry key="S5" value="0.15978248509174847" />
+      <entry key="S10" value="0.8404061821584166" />
+      <entry key="S30" value="3.194736270530203" />
+      <entry key="S60" value="5.425642278652393" />
+      <entry key="M2" value="8.36629497062715" />
+      <entry key="M5" value="14.74475211049142" />
+      <entry key="M10" value="25.476660446175366" />
+      <entry key="M15" value="37.64340864938727" />
+      <entry key="M30" value="74.50073272748074" />
+      <entry key="H1" value="139.12298924134214" />
+      <entry key="H2" value="236.27879066456583" />
+      <entry key="H4" value="342.5435160314381" />
+      <entry key="D1" value="500.9611007277299" />
+      <entry key="W1" value="538.3878994019032" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0000000856004598" />
-      <entry key="S10" value="1.0006870568423591" />
-      <entry key="S30" value="1.4263776592162036" />
-      <entry key="S60" value="3.655370904100319" />
-      <entry key="M2" value="8.289226714994529" />
-      <entry key="M5" value="16.688291753983698" />
-      <entry key="M10" value="27.950734655834687" />
-      <entry key="M15" value="38.6113992505408" />
-      <entry key="M30" value="63.553774919396155" />
-      <entry key="H1" value="95.84911730408243" />
-      <entry key="H2" value="132.51872586519798" />
-      <entry key="H4" value="164.65997322986834" />
-      <entry key="D1" value="204.8662575644578" />
-      <entry key="W1" value="213.5013171280469" />
+      <entry key="MS500" value="1.0000000000675522" />
+      <entry key="S2" value="1.0034914136945656" />
+      <entry key="S5" value="1.1621717615264604" />
+      <entry key="S10" value="1.6857945186885592" />
+      <entry key="S30" value="3.7437753531956446" />
+      <entry key="S60" value="6.6517015386406255" />
+      <entry key="M2" value="12.331188043197551" />
+      <entry key="M5" value="24.455600499627796" />
+      <entry key="M10" value="36.41627103875492" />
+      <entry key="M15" value="44.73263434768427" />
+      <entry key="M30" value="64.53230166206745" />
+      <entry key="H1" value="99.69997728908942" />
+      <entry key="H2" value="150.42673956184572" />
+      <entry key="H4" value="201.99867895351167" />
+      <entry key="D1" value="274.46240808151424" />
+      <entry key="W1" value="291.0797730327839" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.1401506868067266E-4" />
-      <entry key="MS500" value="0.18453930071035413" />
-      <entry key="S2" value="0.6554238151564891" />
-      <entry key="S5" value="0.8445398138160933" />
-      <entry key="S10" value="0.927560800299107" />
-      <entry key="S30" value="1.9364460725751114" />
-      <entry key="S60" value="6.483703164656996" />
-      <entry key="M2" value="17.529254669665022" />
-      <entry key="M5" value="40.68255161333249" />
-      <entry key="M10" value="69.0941869596031" />
-      <entry key="M15" value="93.47584087014243" />
-      <entry key="M30" value="149.51278928611458" />
-      <entry key="H1" value="233.3413557843721" />
-      <entry key="H2" value="345.0400060716983" />
-      <entry key="H4" value="450.8664851731021" />
-      <entry key="D1" value="588.6564575866709" />
-      <entry key="W1" value="618.7606813885029" />
+      <entry key="MS100" value="0.06293472187854492" />
+      <entry key="MS500" value="0.5751459467040929" />
+      <entry key="S2" value="0.8751501819187266" />
+      <entry key="S5" value="1.2252226162627984" />
+      <entry key="S10" value="2.3774576590715872" />
+      <entry key="S30" value="6.758352544676289" />
+      <entry key="S60" value="11.916249285679898" />
+      <entry key="M2" value="20.563839029332293" />
+      <entry key="M5" value="39.10448464360671" />
+      <entry key="M10" value="61.8201247020867" />
+      <entry key="M15" value="82.31411324737789" />
+      <entry key="M30" value="138.98293074250086" />
+      <entry key="H1" value="238.77885367550368" />
+      <entry key="H2" value="386.6693293328326" />
+      <entry key="H4" value="544.5168197092535" />
+      <entry key="D1" value="775.4175610501321" />
+      <entry key="W1" value="829.4667661858027" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -135,60 +187,67 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.ProvaApi.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.base/compose.yaml.tomcat: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.base/compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 1. Només els portàtils: 3.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 2. Un equip.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | De la passa 1. 200: un equip.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 1. 200: el de la URL de Location.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.incidencies-jpa [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.incidencies-jpa [package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [install].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [package].executor&quot;: &quot;Run&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Spring Boot.EjercicioMaterialInicioApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.HolaSpringApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.MaterialApplication.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Jakarta__EE&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.41724136&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ProvaApi (1).executor": "Run",
+    "Application.ProvaApi.executor": "Run",
+    "Docker.base/compose.yaml.tomcat: Compose Deployment.executor": "Run",
+    "Docker.base/compose.yaml: Compose Deployment.executor": "Run",
+    "HTTP Request.peticions | 1. Només els portàtils: 3.executor": "Run",
+    "HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor": "Run",
+    "HTTP Request.peticions | 2. Un equip.executor": "Run",
+    "HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor": "Run",
+    "HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor": "Run",
+    "HTTP Request.peticions | De la passa 1. 200: un equip.executor": "Run",
+    "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
+    "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
+    "HTTP Request.peticions | Part 1. 200: el de la URL de Location.executor": "Run",
+    "HTTP Request.peticions | Part 1. 200: el projector, sense l'id ni el preu.executor": "Run",
+    "HTTP Request.peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu.executor": "Run",
+    "HTTP Request.peticions | Part 2. 201. L'id, \"disponible\" i \"dataAlta\" els decideix el servidor: true i la data d'avui..executor": "Run",
+    "HTTP Request.peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404.executor": "Run",
+    "Maven.incidencies-jpa [clean].executor": "Run",
+    "Maven.incidencies-jpa [package].executor": "Run",
+    "Maven.jdbcdao [clean].executor": "Run",
+    "Maven.jdbcdao [compile].executor": "Run",
+    "Maven.jdbcdao [install].executor": "Run",
+    "Maven.jdbcdao [package].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.EjercicioMaterialInicioApplication.executor": "Run",
+    "Spring Boot.HolaSpringApplication.executor": "Run",
+    "Spring Boot.MaterialApplication (2).executor": "Run",
+    "Spring Boot.MaterialApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "Jakarta__EE",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.41724136",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/codi-explicatiu/jdbcdao/src/main/java/org/example/jdbcdao/model" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/base" />
       <recent name="$PROJECT_DIR$/ejercicio-material-inicio" />
       <recent name="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio" />
       <recent name="$PROJECT_DIR$/codi-explicatiu/jdbcdao/src/main/webapp/WEB-INF" />
@@ -211,10 +270,10 @@
         <entry key="HttpClient.HttpRequestRunConfigurationType">
           <value>
             <map>
-              <entry key="peticions | De la passa 1. 200: un equip" value="STOPPED" />
-              <entry key="peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició." value="STOPPED" />
-              <entry key="peticions | Part 1. 200: el de la URL de Location" value="STOPPED" />
-              <entry key="peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404" value="STOPPED" />
+              <entry key="peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." value="STOPPED" />
+              <entry key="peticions | Part 1. 200: el projector, sense l'id ni el preu" value="STOPPED" />
+              <entry key="peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" value="STOPPED" />
+              <entry key="peticions | Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." value="STOPPED" />
             </map>
           </value>
         </entry>
@@ -223,16 +282,17 @@
             <map>
               <entry key="HolaSpringApplication" value="STOPPED" />
               <entry key="MaterialApplication" value="STOPPED" />
+              <entry key="MaterialApplication (2)" value="STOPPED" />
             </map>
           </value>
         </entry>
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Application.ProvaApi">
-    <configuration name="ProvaApi" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Application.ProvaApi (1)">
+    <configuration name="ProvaApi (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="proves.ProvaApi" />
-      <module name="material" />
+      <module name="material (2)" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="proves.*" />
@@ -243,16 +303,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="peticions | De la passa 1. 200: un equip" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-crud/peticions.http" executionIdentifier="De la passa 1. 200: un equip" index="2" runType="Run single request">
+    <configuration name="peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." runType="Run single request">
       <method v="2" />
     </configuration>
-    <configuration name="peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-crud/peticions.http" executionIdentifier="Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició." runType="Run single request">
+    <configuration name="peticions | Part 1. 200: el projector, sense l'id ni el preu" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Part 1. 200: el projector, sense l'id ni el preu" index="2" runType="Run single request">
       <method v="2" />
     </configuration>
-    <configuration name="peticions | Part 1. 200: el de la URL de Location" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-crud/peticions.http" executionIdentifier="Part 1. 200: el de la URL de Location" index="4" runType="Run single request">
+    <configuration name="peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" index="3" runType="Run single request">
       <method v="2" />
     </configuration>
-    <configuration name="peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-crud/peticions.http" executionIdentifier="Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404" index="8" runType="Run single request">
+    <configuration name="peticions | Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." index="4" runType="Run single request">
       <method v="2" />
     </configuration>
     <configuration default="true" type="JetRunConfigurationType">
@@ -285,6 +345,14 @@
     <configuration name="MaterialApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
       <module name="material (1)" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="aula.MaterialApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MaterialApplication (2)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="material (2)" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="aula.MaterialApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -338,11 +406,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ProvaApi" />
-        <item itemvalue="HTTP Request.peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404" />
-        <item itemvalue="HTTP Request.peticions | Part 1. 200: el de la URL de Location" />
-        <item itemvalue="HTTP Request.peticions | De la passa 1. 200: un equip" />
-        <item itemvalue="HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició." />
+        <item itemvalue="Application.ProvaApi (1)" />
+        <item itemvalue="HTTP Request.peticions | Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." />
+        <item itemvalue="HTTP Request.peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" />
+        <item itemvalue="HTTP Request.peticions | Part 1. 200: el projector, sense l'id ni el preu" />
+        <item itemvalue="HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." />
       </list>
     </recent_temporary>
   </component>
@@ -379,6 +447,7 @@
     <MESSAGE value="crud" />
     <MESSAGE value="Nueva teoría" />
     <MESSAGE value="Nueva teoría dto" />
-    <option name="LAST_COMMIT_MESSAGE" value="Nueva teoría dto" />
+    <MESSAGE value="+ teoría dto" />
+    <option name="LAST_COMMIT_MESSAGE" value="+ teoría dto" />
   </component>
 </project>

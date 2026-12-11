@@ -13,6 +13,7 @@
         <module name="3-mysql" />
         <module name="material (1)" />
         <module name="6-jpa" />
+        <module name="material (2)" />
         <module name="5-jdbc" />
         <module name="1-spring-boot" />
         <module name="material" />
@@ -52,6 +53,7 @@
       <module name="hola-spring" options="-parameters" />
       <module name="material" options="-parameters" />
       <module name="material (1)" options="-parameters" />
+      <module name="material (2)" options="-parameters" />
     </option>
   </component>
 </project>

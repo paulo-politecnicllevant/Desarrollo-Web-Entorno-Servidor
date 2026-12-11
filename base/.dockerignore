@@ -1,0 +1,5 @@
+primer/target
+.idea
+**/*.iml
+docker
+compose.yaml
