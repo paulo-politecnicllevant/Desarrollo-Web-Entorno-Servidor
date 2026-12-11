@@ -11,6 +11,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
+import tasques.dto.TascaDto;
 import tasques.model.GestorTasques;
 import tasques.model.Tasca;
 
@@ -33,8 +34,8 @@ public class TascaController {
 
     // GET /api/tasques i GET /api/tasques?feta=false: 200, i un array
     @GetMapping
-    public List<Tasca> llista(@RequestParam(required = false) Boolean feta) {
-        return gestor.llista(feta);
+    public List<TascaDto> llista(@RequestParam(required = false) Boolean feta) {
+        return gestor.ordenadesPerNom();
     }
 
     // GET /api/tasques/2: 200 amb la tasca, o 404 sense cos

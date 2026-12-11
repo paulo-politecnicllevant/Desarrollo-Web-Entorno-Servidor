@@ -21,27 +21,19 @@
         <module name="2-jsp" />
         <module name="jdbcdao" />
       </profile>
-      <profile name="Annotation profile for ejercicio-material-inicio" enabled="true">
-        <sourceOutputDir name="target/generated-sources/annotations" />
-        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
-        <outputRelativeToContentRoot value="true" />
-        <processorPath useClasspath="false">
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
-          <entry name="$MAVEN_REPOSITORY$/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar" />
-        </processorPath>
-        <module name="ejercicio-material-inicio" />
-      </profile>
       <profile name="Annotation profile for 4-dto" enabled="true">
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <processorPath useClasspath="false">
           <entry name="$MAVEN_REPOSITORY$/org/mapstruct/mapstruct-processor/1.6.3/mapstruct-processor-1.6.3.jar" />
+          <entry name="$MAVEN_REPOSITORY$/org/mapstruct/mapstruct-processor/1.6.3/mapstruct-processor-1.6.3.jar" />
         </processorPath>
         <module name="4-dto" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
+      <module name="ejercicio-material-inicio" target="25" />
       <module name="Herencia-Vehiculos" target="25" />
       <module name="practica-son-ametler" target="17" />
       <module name="practica-son-ametler (1)" target="17" />

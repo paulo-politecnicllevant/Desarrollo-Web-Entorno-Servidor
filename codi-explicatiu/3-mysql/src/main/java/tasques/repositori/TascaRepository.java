@@ -17,4 +17,5 @@ public interface TascaRepository extends JpaRepository<Tasca, Integer> {
 
     // PROVA 1: descomentau aquest mètode, que ningú no crida, i compilau
     // List<Tasca> findByFetaa(boolean feta);
+    List<Tasca> findAllByOrderByTitolDesc();
 }

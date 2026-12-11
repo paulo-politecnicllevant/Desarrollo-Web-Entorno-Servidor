@@ -2,8 +2,10 @@ package tasques.model;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
+import tasques.dto.TascaDto;
 import tasques.repositori.TascaRepository;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
@@ -16,6 +18,8 @@ import java.util.Optional;
 public class GestorTasques {
 
     private final TascaRepository tasques;
+
+    TascaRepository tascaRepository;
 
     public GestorTasques(TascaRepository tasques) {
         this.tasques = tasques;
@@ -37,6 +41,21 @@ public class GestorTasques {
         // PROVA 3: comentau aquesta línia, i enviau un POST amb "id": 1
         tasca.setId(null);
         return tasques.save(tasca);         // INSERT, i la torna amb l'id que ha posat MySQL
+    }
+
+    public List<TascaDto> ordenadesPerNom(){
+        List<Tasca> tasques = tascaRepository.findAllByOrderByTitolDesc();
+        List<TascaDto> tasquesDto = new ArrayList<>();
+
+        for(Tasca tasca : tasques){
+            TascaDto tascaDto = new TascaDto();
+            tascaDto.setDataLimit(tasca.getDataLimit());
+            tascaDto.setFeta(tasca.isFeta());
+            tascaDto.setTitol(tasca.getTitol());
+
+            tasquesDto.add(tascaDto);
+        }
+        return tasquesDto;
     }
 
     /** Buit si no existeix. Canvia tots els camps, menys l'id. */

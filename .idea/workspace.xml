@@ -4,8 +4,26 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="crud">
+    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="Nueva teoría">
+      <change afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/dto/TascaDto.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/controlador/TascaController.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/controlador/TascaController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/model/GestorTasques.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/model/GestorTasques.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/repositori/TascaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/codi-explicatiu/3-mysql/src/main/java/tasques/repositori/TascaRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/peticions.http" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/pom.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/respuestas.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/EjercicioMaterialInicioApplication.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/controller/EquipController.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/model/Equip.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/java/org/example/ejerciciomaterialinicio/model/GestorMaterial.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/main/resources/application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/ejercicio-material-inicio/src/test/java/org/example/ejerciciomaterialinicio/EjercicioMaterialInicioApplicationTests.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,7 +41,6 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
-    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -49,61 +66,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0867588736739332E-83" />
-      <entry key="MS500" value="2.5540337936522655E-17" />
-      <entry key="S2" value="7.151426842832016E-5" />
-      <entry key="S5" value="0.025913071052091872" />
-      <entry key="S10" value="0.24461818217540737" />
-      <entry key="S30" value="1.5808588133174963" />
-      <entry key="S60" value="3.204178740969084" />
-      <entry key="M2" value="5.873413061834656" />
-      <entry key="M5" value="13.411080487667553" />
-      <entry key="M10" value="26.101739415368602" />
-      <entry key="M15" value="36.501360497332925" />
-      <entry key="M30" value="60.84982392814446" />
-      <entry key="H1" value="107.74764861002951" />
-      <entry key="H2" value="177.64115481940894" />
-      <entry key="H4" value="244.65046234959306" />
-      <entry key="D1" value="331.0441313960117" />
-      <entry key="W1" value="349.75061991796724" />
+      <entry key="MS100" value="9.335600164186113E-240" />
+      <entry key="MS500" value="1.5664302756655E-48" />
+      <entry key="S2" value="1.4987016654963237E-12" />
+      <entry key="S5" value="3.282533407299527E-5" />
+      <entry key="S10" value="0.009799502954811006" />
+      <entry key="S30" value="0.5881481805139438" />
+      <entry key="S60" value="2.961784008871428" />
+      <entry key="M2" value="9.40850930363173" />
+      <entry key="M5" value="24.13797084756414" />
+      <entry key="M10" value="41.2592425139849" />
+      <entry key="M15" value="54.966571535662275" />
+      <entry key="M30" value="86.03759237604368" />
+      <entry key="H1" value="137.54907650351305" />
+      <entry key="H2" value="212.55986228187518" />
+      <entry key="H4" value="286.23033789472834" />
+      <entry key="D1" value="383.79512862213807" />
+      <entry key="W1" value="405.2600979185698" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000474736054197" />
-      <entry key="S2" value="1.1108968091953624" />
-      <entry key="S5" value="1.6768049280523456" />
-      <entry key="S10" value="2.3839190248491997" />
-      <entry key="S30" value="4.209408346044122" />
-      <entry key="S60" value="6.517839101897773" />
-      <entry key="M2" value="10.27812549691422" />
-      <entry key="M5" value="18.929935536412067" />
-      <entry key="M10" value="31.405161523986465" />
-      <entry key="M15" value="41.57287571564181" />
-      <entry key="M30" value="62.24953234540787" />
-      <entry key="H1" value="88.71791876706027" />
-      <entry key="H2" value="119.6918689791843" />
-      <entry key="H4" value="146.88443833448912" />
-      <entry key="D1" value="180.57677940541757" />
-      <entry key="W1" value="187.7560612643887" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000856004598" />
+      <entry key="S10" value="1.0006870568423591" />
+      <entry key="S30" value="1.4263776592162036" />
+      <entry key="S60" value="3.655370904100319" />
+      <entry key="M2" value="8.289226714994529" />
+      <entry key="M5" value="16.688291753983698" />
+      <entry key="M10" value="27.950734655834687" />
+      <entry key="M15" value="38.6113992505408" />
+      <entry key="M30" value="63.553774919396155" />
+      <entry key="H1" value="95.84911730408243" />
+      <entry key="H2" value="132.51872586519798" />
+      <entry key="H4" value="164.65997322986834" />
+      <entry key="D1" value="204.8662575644578" />
+      <entry key="W1" value="213.5013171280469" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.014884968719436526" />
-      <entry key="MS500" value="0.43107402357637536" />
-      <entry key="S2" value="0.8715107105066827" />
-      <entry key="S5" value="1.4952364027068807" />
-      <entry key="S10" value="2.4380647081938402" />
-      <entry key="S30" value="5.617342700673065" />
-      <entry key="S60" value="9.568641887962553" />
-      <entry key="M2" value="16.019505187314728" />
-      <entry key="M5" value="32.23146357672398" />
-      <entry key="M10" value="57.411073685130525" />
-      <entry key="M15" value="77.98887879486757" />
-      <entry key="M30" value="123.03521878395715" />
-      <entry key="H1" value="196.41936294951103" />
-      <entry key="H2" value="297.3013224952391" />
-      <entry key="H4" value="391.5151915083171" />
-      <entry key="D1" value="511.6168184011999" />
-      <entry key="W1" value="537.506071811956" />
+      <entry key="MS100" value="2.1401506868067266E-4" />
+      <entry key="MS500" value="0.18453930071035413" />
+      <entry key="S2" value="0.6554238151564891" />
+      <entry key="S5" value="0.8445398138160933" />
+      <entry key="S10" value="0.927560800299107" />
+      <entry key="S30" value="1.9364460725751114" />
+      <entry key="S60" value="6.483703164656996" />
+      <entry key="M2" value="17.529254669665022" />
+      <entry key="M5" value="40.68255161333249" />
+      <entry key="M10" value="69.0941869596031" />
+      <entry key="M15" value="93.47584087014243" />
+      <entry key="M30" value="149.51278928611458" />
+      <entry key="H1" value="233.3413557843721" />
+      <entry key="H2" value="345.0400060716983" />
+      <entry key="H4" value="450.8664851731021" />
+      <entry key="D1" value="588.6564575866709" />
+      <entry key="W1" value="618.7606813885029" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -297,6 +314,14 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TasquesApplication (3)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="4-dto" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="tasques.TasquesApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="TasquesApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
       <module name="1-spring-boot" />
@@ -352,6 +377,8 @@
     <MESSAGE value="Nuevo ejemplo" />
     <MESSAGE value="teoria" />
     <MESSAGE value="crud" />
-    <option name="LAST_COMMIT_MESSAGE" value="crud" />
+    <MESSAGE value="Nueva teoría" />
+    <MESSAGE value="Nueva teoría dto" />
+    <option name="LAST_COMMIT_MESSAGE" value="Nueva teoría dto" />
   </component>
 </project>
