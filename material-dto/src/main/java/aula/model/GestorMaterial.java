@@ -84,18 +84,14 @@ public class GestorMaterial {
     
     /** Buit si no existeix. Canvia tots els camps, menys el codi i l'id. */
     @Transactional
-    public Optional<Equip> modifica(String codi, Equip dades) {
+    public Optional<EquipDto> modifica(String codi, EquipPeticio peticio) {
         Optional<Equip> trobat = equips.findByCodi(codi);
-        if (trobat.isEmpty()) {
-            return Optional.empty();
-        }
+
         Equip equip = trobat.get();
-        equip.setTipus(dades.getTipus());
-        equip.setDescripcio(dades.getDescripcio());
-        equip.setDisponible(dades.isDisponible());
-        equip.setPreu(dades.getPreu());
-        equip.setDataAlta(dades.getDataAlta());
-        return Optional.of(equip);      // Cap save: en acabar la transacció, Hibernate fa l'UPDATE
+
+        equipMapper.actualitza(peticio, equip);
+
+        return Optional.of(equipMapper.aDto(equip));
     }
 
     /** Fals si no existia. */

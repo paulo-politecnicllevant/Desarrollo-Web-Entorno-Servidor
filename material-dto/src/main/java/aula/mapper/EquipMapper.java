@@ -19,12 +19,12 @@ public class EquipMapper {
 
     public Equip aEntitat(EquipPeticio equipPeticio){
         Equip equip = new Equip();
+        equip.setCodi(equipPeticio.codi());
         actualitza(equipPeticio, equip);
         return equip;
     }
 
     public void actualitza(EquipPeticio peticio, Equip equip) {
-        equip.setCodi(peticio.codi());
         equip.setTipus(peticio.tipus());
         equip.setDescripcio(peticio.descripcio());
         equip.setPreu(peticio.preu());

@@ -1,6 +1,7 @@
 package aula.controlador;
 
 import aula.dto.EquipDto;
+import aula.dto.EquipPeticio;
 import aula.model.Equip;
 import aula.model.GestorMaterial;
 import aula.model.ResultatPrestec;
@@ -60,20 +61,20 @@ public class EquipController {
 
     // POST /api/equips: 201 amb l'equip i la capçalera Location, o 409 si el codi ja hi és
     @PostMapping
-    public ResponseEntity<Equip> crea(@RequestBody Equip equip) {
-        Optional<Equip> nou = gestor.crea(equip);
+    public ResponseEntity<EquipDto> crea(@RequestBody EquipPeticio peticio) {
+        Optional<EquipDto> nou = gestor.crea(peticio);
         if (nou.isEmpty()) {
             return ResponseEntity.status(HttpStatus.CONFLICT).build();
         }
         URI on = ServletUriComponentsBuilder.fromCurrentRequest()
-                .path("/{codi}").buildAndExpand(nou.get().getCodi()).toUri();
+                .path("/{codi}").buildAndExpand(nou.get().codi()).toUri();
         return ResponseEntity.created(on).body(nou.get());
     }
 
     // PUT /api/equips/PROJ-01: 200 amb l'equip modificat, o 404
     @PutMapping("/{codi}")
-    public ResponseEntity<Equip> modifica(@PathVariable String codi, @RequestBody Equip equip) {
-        return ResponseEntity.of(gestor.modifica(codi, equip));
+    public ResponseEntity<EquipDto> modifica(@PathVariable String codi, @RequestBody EquipPeticio peticio) {
+        return ResponseEntity.of(gestor.modifica(codi, peticio));
     }
 
     // DELETE /api/equips/PROJ-01: 204 sense cos, o 404
