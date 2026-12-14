@@ -4,8 +4,15 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="+ teoría dto">
+    <list default="true" id="d12c3e7e-21c8-4620-a53f-e080410d7bf4" name="Changes" comment="nueva teoria + nueva actividad validación">
+      <change afterPath="$PROJECT_DIR$/material-validacio/src/main/java/aula/model/ResultatEsborrat.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/material-validacio/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/material-validacio/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/material-validacio/src/main/java/aula/controlador/EquipController.java" beforeDir="false" afterPath="$PROJECT_DIR$/material-validacio/src/main/java/aula/controlador/EquipController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/material-validacio/src/main/java/aula/dto/EquipPeticio.java" beforeDir="false" afterPath="$PROJECT_DIR$/material-validacio/src/main/java/aula/dto/EquipPeticio.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -18,6 +25,7 @@
         <option value="Jsp File" />
         <option value="Class" />
         <option value="Record" />
+        <option value="Enum" />
       </list>
     </option>
   </component>
@@ -49,61 +57,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="4.9929809717909325E-57" />
-      <entry key="MS500" value="5.494886123305141E-12" />
-      <entry key="S2" value="0.0019525564234006108" />
-      <entry key="S5" value="0.15978248509174847" />
-      <entry key="S10" value="0.8404061821584166" />
-      <entry key="S30" value="3.194736270530203" />
-      <entry key="S60" value="5.425642278652393" />
-      <entry key="M2" value="8.36629497062715" />
-      <entry key="M5" value="14.74475211049142" />
-      <entry key="M10" value="25.476660446175366" />
-      <entry key="M15" value="37.64340864938727" />
-      <entry key="M30" value="74.50073272748074" />
-      <entry key="H1" value="139.12298924134214" />
-      <entry key="H2" value="236.27879066456583" />
-      <entry key="H4" value="342.5435160314381" />
-      <entry key="D1" value="500.9611007277299" />
-      <entry key="W1" value="538.3878994019032" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="5.528800988121896E-70" />
+      <entry key="S2" value="4.849062043379089E-18" />
+      <entry key="S5" value="1.187139765604379E-7" />
+      <entry key="S10" value="3.555510965104895E-4" />
+      <entry key="S30" value="0.1055310776036204" />
+      <entry key="S60" value="0.5530474367479268" />
+      <entry key="M2" value="1.5068489703133403" />
+      <entry key="M5" value="4.157425374004598" />
+      <entry key="M10" value="9.480355068241431" />
+      <entry key="M15" value="16.72837304890258" />
+      <entry key="M30" value="45.536301587185626" />
+      <entry key="H1" value="107.83690100337827" />
+      <entry key="H2" value="210.6517661750744" />
+      <entry key="H4" value="330.2485536730035" />
+      <entry key="D1" value="518.8033620080754" />
+      <entry key="W1" value="564.8187279429801" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000000000675522" />
-      <entry key="S2" value="1.0034914136945656" />
-      <entry key="S5" value="1.1621717615264604" />
-      <entry key="S10" value="1.6857945186885592" />
-      <entry key="S30" value="3.7437753531956446" />
-      <entry key="S60" value="6.6517015386406255" />
-      <entry key="M2" value="12.331188043197551" />
-      <entry key="M5" value="24.455600499627796" />
-      <entry key="M10" value="36.41627103875492" />
-      <entry key="M15" value="44.73263434768427" />
-      <entry key="M30" value="64.53230166206745" />
-      <entry key="H1" value="99.69997728908942" />
-      <entry key="H2" value="150.42673956184572" />
-      <entry key="H4" value="201.99867895351167" />
-      <entry key="D1" value="274.46240808151424" />
-      <entry key="W1" value="291.0797730327839" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000012084458" />
+      <entry key="S10" value="1.0000347627968653" />
+      <entry key="S30" value="1.0330827237242677" />
+      <entry key="S60" value="1.201994191735654" />
+      <entry key="M2" value="1.616645694578898" />
+      <entry key="M5" value="3.5644684066234995" />
+      <entry key="M10" value="8.722073919147594" />
+      <entry key="M15" value="15.355407242580057" />
+      <entry key="M30" value="36.589134358835" />
+      <entry key="H1" value="75.59264820346588" />
+      <entry key="H2" value="133.3494882561836" />
+      <entry key="H4" value="194.7194017873586" />
+      <entry key="D1" value="284.96932501362795" />
+      <entry key="W1" value="306.2414746221832" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.06293472187854492" />
-      <entry key="MS500" value="0.5751459467040929" />
-      <entry key="S2" value="0.8751501819187266" />
-      <entry key="S5" value="1.2252226162627984" />
-      <entry key="S10" value="2.3774576590715872" />
-      <entry key="S30" value="6.758352544676289" />
-      <entry key="S60" value="11.916249285679898" />
-      <entry key="M2" value="20.563839029332293" />
-      <entry key="M5" value="39.10448464360671" />
-      <entry key="M10" value="61.8201247020867" />
-      <entry key="M15" value="82.31411324737789" />
-      <entry key="M30" value="138.98293074250086" />
-      <entry key="H1" value="238.77885367550368" />
-      <entry key="H2" value="386.6693293328326" />
-      <entry key="H4" value="544.5168197092535" />
-      <entry key="D1" value="775.4175610501321" />
-      <entry key="W1" value="829.4667661858027" />
+      <entry key="MS100" value="0.007188966020506835" />
+      <entry key="MS500" value="0.3726775966997301" />
+      <entry key="S2" value="0.7813278801723174" />
+      <entry key="S5" value="0.906010802813916" />
+      <entry key="S10" value="0.952201638486358" />
+      <entry key="S30" value="1.1189563033607821" />
+      <entry key="S60" value="1.738519328922391" />
+      <entry key="M2" value="3.1066293708189385" />
+      <entry key="M5" value="7.698194422249464" />
+      <entry key="M10" value="18.172766757691125" />
+      <entry key="M15" value="32.051521224748896" />
+      <entry key="M30" value="82.09016149071388" />
+      <entry key="H1" value="183.3927048911611" />
+      <entry key="H2" value="343.9675768289095" />
+      <entry key="H4" value="524.9427415539074" />
+      <entry key="D1" value="803.7663921831077" />
+      <entry key="W1" value="871.0592322081728" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -118,60 +126,64 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.ProvaApi (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.ProvaApi.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.base/compose.yaml.tomcat: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;Docker.base/compose.yaml: Compose Deployment.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 1. Només els portàtils: 3.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 2. Un equip.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | De la passa 1. 200: un equip.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 1. 200: el de la URL de Location.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 1. 200: el projector, sense l'id ni el preu.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu.executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 2. 201. L'id, \&quot;disponible\&quot; i \&quot;dataAlta\&quot; els decideix el servidor: true i la data d'avui..executor&quot;: &quot;Run&quot;,
-    &quot;HTTP Request.peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404.executor&quot;: &quot;Run&quot;,
-    &quot;Maven.incidencies-jpa [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.incidencies-jpa [package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [install].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.jdbcdao [package].executor&quot;: &quot;Run&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;Spring Boot.EjercicioMaterialInicioApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.HolaSpringApplication.executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.MaterialApplication (2).executor&quot;: &quot;Run&quot;,
-    &quot;Spring Boot.MaterialApplication.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;Jakarta__EE&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.41724136&quot;,
-    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ProvaApi (1).executor": "Run",
+    "Application.ProvaApi.executor": "Run",
+    "Docker.base/compose.yaml.tomcat: Compose Deployment.executor": "Run",
+    "Docker.base/compose.yaml: Compose Deployment.executor": "Run",
+    "HTTP Request.peticions | 1. Només els portàtils: 3.executor": "Run",
+    "HTTP Request.peticions | 1. Un tipus que no hi és: un array buit, i un 200.executor": "Run",
+    "HTTP Request.peticions | 2. Un equip.executor": "Run",
+    "HTTP Request.peticions | 2. Un que no existeix: 404, sense cos.executor": "Run",
+    "HTTP Request.peticions | 3. Ampliació: els disponibles, 4.executor": "Run",
+    "HTTP Request.peticions | De la passa 1. 200: un equip.executor": "Run",
+    "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
+    "HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb l'aplicació en marxa, i premeu ▶ al costat de cada petició..executor": "Run",
+    "HTTP Request.peticions | Part 1. 200: el de la URL de Location.executor": "Run",
+    "HTTP Request.peticions | Part 1. 200: el projector, sense l'id ni el preu.executor": "Run",
+    "HTTP Request.peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu.executor": "Run",
+    "HTTP Request.peticions | Part 1. 400: tres decimals al preu. Ara, un 201, i MySQL l'arrodoneix a 12.35.executor": "Run",
+    "HTTP Request.peticions | Part 1. 400: un JSON buit. Ara, un 500 de MySQL: Column 'codi' cannot be null..executor": "Run",
+    "HTTP Request.peticions | Part 1. 400: un codi en minúscules, un tipus que no existeix i un preu negatiu. Ara, un 201..executor": "Run",
+    "HTTP Request.peticions | Part 2. 201. L'id, \"disponible\" i \"dataAlta\" els decideix el servidor: true i la data d'avui..executor": "Run",
+    "HTTP Request.peticions | Part 3. 204, sense cos. Executau-la dues vegades: la segona, 404.executor": "Run",
+    "Maven.incidencies-jpa [clean].executor": "Run",
+    "Maven.incidencies-jpa [package].executor": "Run",
+    "Maven.jdbcdao [clean].executor": "Run",
+    "Maven.jdbcdao [compile].executor": "Run",
+    "Maven.jdbcdao [install].executor": "Run",
+    "Maven.jdbcdao [package].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.EjercicioMaterialInicioApplication.executor": "Run",
+    "Spring Boot.HolaSpringApplication.executor": "Run",
+    "Spring Boot.MaterialApplication (2).executor": "Run",
+    "Spring Boot.MaterialApplication (3).executor": "Run",
+    "Spring Boot.MaterialApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "Jakarta__EE",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/alumati/Escriptori/2o DAW/Desarrollo-Web-Entorno-Servidor",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.41724136",
+    "run.configurations.included.in.services": "true",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$" />
@@ -202,9 +214,9 @@
           <value>
             <map>
               <entry key="peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." value="STOPPED" />
-              <entry key="peticions | Part 1. 200: el projector, sense l'id ni el preu" value="STOPPED" />
-              <entry key="peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" value="STOPPED" />
-              <entry key="peticions | Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." value="STOPPED" />
+              <entry key="peticions | Part 1. 400: tres decimals al preu. Ara, un 201, i MySQL l'arrodoneix a 12.35" value="STOPPED" />
+              <entry key="peticions | Part 1. 400: un JSON buit. Ara, un 500 de MySQL: Column 'codi' cannot be null." value="STOPPED" />
+              <entry key="peticions | Part 1. 400: un codi en minúscules, un tipus que no existeix i un preu negatiu. Ara, un 201." value="STOPPED" />
             </map>
           </value>
         </entry>
@@ -214,16 +226,17 @@
               <entry key="HolaSpringApplication" value="STOPPED" />
               <entry key="MaterialApplication" value="STOPPED" />
               <entry key="MaterialApplication (2)" value="STOPPED" />
+              <entry key="MaterialApplication (3)" value="STOPPED" />
             </map>
           </value>
         </entry>
       </map>
     </option>
   </component>
-  <component name="RunManager" selected="Application.ProvaApi (1)">
-    <configuration name="ProvaApi (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Application.ProvaApi">
+    <configuration name="ProvaApi" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="proves.ProvaApi" />
-      <module name="material (2)" />
+      <module name="material (3)" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="proves.*" />
@@ -234,16 +247,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." runType="Run single request">
+    <configuration name="peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-validacio/peticions.http" executionIdentifier="Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." runType="Run single request">
       <method v="2" />
     </configuration>
-    <configuration name="peticions | Part 1. 200: el projector, sense l'id ni el preu" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Part 1. 200: el projector, sense l'id ni el preu" index="2" runType="Run single request">
+    <configuration name="peticions | Part 1. 400: tres decimals al preu. Ara, un 201, i MySQL l'arrodoneix a 12.35" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-validacio/peticions.http" executionIdentifier="Part 1. 400: tres decimals al preu. Ara, un 201, i MySQL l'arrodoneix a 12.35" index="4" runType="Run single request">
       <method v="2" />
     </configuration>
-    <configuration name="peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" index="3" runType="Run single request">
+    <configuration name="peticions | Part 1. 400: un JSON buit. Ara, un 500 de MySQL: Column 'codi' cannot be null." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-validacio/peticions.http" executionIdentifier="Part 1. 400: un JSON buit. Ara, un 500 de MySQL: Column 'codi' cannot be null." index="2" runType="Run single request">
       <method v="2" />
     </configuration>
-    <configuration name="peticions | Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-dto/peticions.http" executionIdentifier="Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." index="4" runType="Run single request">
+    <configuration name="peticions | Part 1. 400: un codi en minúscules, un tipus que no existeix i un preu negatiu. Ara, un 201." type="HttpClient.HttpRequestRunConfigurationType" factoryName="HTTP Request" temporary="true" nameIsGenerated="true" path="$PROJECT_DIR$/material-validacio/peticions.http" executionIdentifier="Part 1. 400: un codi en minúscules, un tipus que no existeix i un preu negatiu. Ara, un 201." index="3" runType="Run single request">
       <method v="2" />
     </configuration>
     <configuration default="true" type="JetRunConfigurationType">
@@ -284,6 +297,14 @@
     <configuration name="MaterialApplication (2)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
       <module name="material (2)" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="aula.MaterialApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MaterialApplication (3)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="material (3)" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="aula.MaterialApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -337,10 +358,10 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.ProvaApi (1)" />
-        <item itemvalue="HTTP Request.peticions | Part 2. 201. L'id, &quot;disponible&quot; i &quot;dataAlta&quot; els decideix el servidor: true i la data d'avui." />
-        <item itemvalue="HTTP Request.peticions | Part 1. 200: els que es poden prestar ara, sense l'id ni el preu" />
-        <item itemvalue="HTTP Request.peticions | Part 1. 200: el projector, sense l'id ni el preu" />
+        <item itemvalue="Application.ProvaApi" />
+        <item itemvalue="HTTP Request.peticions | Part 1. 400: tres decimals al preu. Ara, un 201, i MySQL l'arrodoneix a 12.35" />
+        <item itemvalue="HTTP Request.peticions | Part 1. 400: un codi en minúscules, un tipus que no existeix i un preu negatiu. Ara, un 201." />
+        <item itemvalue="HTTP Request.peticions | Part 1. 400: un JSON buit. Ara, un 500 de MySQL: Column 'codi' cannot be null." />
         <item itemvalue="HTTP Request.peticions | Obriu aquest fitxer a IntelliJ, amb MySQL i l'aplicació en marxa, i premeu ▶ al costat de cada petició." />
       </list>
     </recent_temporary>
@@ -379,6 +400,7 @@
     <MESSAGE value="Nueva teoría" />
     <MESSAGE value="Nueva teoría dto" />
     <MESSAGE value="+ teoría dto" />
-    <option name="LAST_COMMIT_MESSAGE" value="+ teoría dto" />
+    <MESSAGE value="nueva teoria + nueva actividad validación" />
+    <option name="LAST_COMMIT_MESSAGE" value="nueva teoria + nueva actividad validación" />
   </component>
 </project>

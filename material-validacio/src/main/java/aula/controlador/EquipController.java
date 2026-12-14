@@ -4,6 +4,7 @@ import aula.dto.EquipDto;
 import aula.dto.EquipPeticio;
 import aula.model.GestorMaterial;
 import aula.model.ResultatPrestec;
+import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
@@ -60,7 +61,7 @@ public class EquipController {
 
     // POST /api/equips: 201 amb l'equip i la capçalera Location, o 409 si el codi ja hi és
     @PostMapping
-    public ResponseEntity<EquipDto> crea(@RequestBody EquipPeticio peticio) {
+    public ResponseEntity<EquipDto> crea(@Valid @RequestBody EquipPeticio peticio) {
         Optional<EquipDto> nou = gestor.crea(peticio);
         if (nou.isEmpty()) {
             return ResponseEntity.status(HttpStatus.CONFLICT).build();
@@ -72,7 +73,7 @@ public class EquipController {
 
     // PUT /api/equips/PROJ-01: 200 amb l'equip modificat, o 404
     @PutMapping("/{codi}")
-    public ResponseEntity<EquipDto> modifica(@PathVariable String codi, @RequestBody EquipPeticio peticio) {
+    public ResponseEntity<EquipDto> modifica(@PathVariable String codi, @Valid @RequestBody EquipPeticio peticio) {
         return ResponseEntity.of(gestor.modifica(codi, peticio));
     }
 
