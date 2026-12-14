@@ -7,20 +7,13 @@ import aula.model.ResultatPrestec;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.DeleteMapping;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.PutMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RequestParam;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.validation.FieldError;
+import org.springframework.web.bind.MethodArgumentNotValidException;
+import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 
 import java.net.URI;
-import java.util.List;
-import java.util.Optional;
+import java.util.*;
 
 /**
  * El controlador de material-dto. Rep un EquipPeticio i torna EquipDto, però encara no comprova la petició.
@@ -80,12 +73,12 @@ public class EquipController {
     // DELETE /api/equips/PROJ-01: 204 sense cos, o 404. Part 3: 409 si està prestat
     @DeleteMapping("/{codi}")
     public ResponseEntity<Void> esborra(@PathVariable String codi) {
-        if (gestor.esborra(codi)) {
-            return ResponseEntity.noContent().build();
-        }
-        return ResponseEntity.notFound().build();
+        return switch (gestor.esborra(codi)) {
+            case ESBORRAT -> ResponseEntity.noContent().build();
+            case NO_EXISTEIX -> ResponseEntity.notFound().build();
+            case PRESTAT -> ResponseEntity.status(HttpStatus.CONFLICT).build();
+        };
     }
-
     // ── El préstec, un recurs dins l'equip ──
 
     // POST /api/equips/PORT-01/prestec: crear el préstec. 204, 404, o 409 si ja estava prestat
@@ -106,5 +99,14 @@ public class EquipController {
             case NO_EXISTEIX -> ResponseEntity.notFound().build();
             case JA_ESTAVA -> ResponseEntity.status(HttpStatus.CONFLICT).build();
         };
+    }
+
+    @ExceptionHandler(MethodArgumentNotValidException.class)
+    public ResponseEntity<Map<String, String>> errorsDeValidacio(MethodArgumentNotValidException e) {
+        Map<String, String> errors = new TreeMap<>();
+        for (FieldError error : e.getBindingResult().getFieldErrors()) {
+            errors.putIfAbsent(error.getField(), error.getDefaultMessage());
+        }
+        return ResponseEntity.badRequest().body(errors);
     }
 }
