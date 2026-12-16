@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_1.xsd"
+         version="6.1">
+
+    <!-- Sense això, els accents d'un formulari POST arriben malament -->
+    <request-character-encoding>UTF-8</request-character-encoding>
+
+    <!-- L'arrel de l'aplicació obre productes -->
+    <welcome-file-list>
+        <welcome-file>productes</welcome-file>
+    </welcome-file-list>
+
+    <!-- Els Servlets i els filtres es declaren amb anotacions: @WebServlet i @WebFilter -->
+</web-app>

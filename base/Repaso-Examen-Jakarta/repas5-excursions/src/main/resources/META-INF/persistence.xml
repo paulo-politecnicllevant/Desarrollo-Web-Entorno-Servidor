@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- La configuració de JPA. Només la fa servir qui triï JPA: amb JDBC no es llegeix mai -->
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.2">
+
+    <persistence-unit name="excursions">
+        <class>cat.politecnicllevant.excursions.model.Excursio</class>
+
+        <properties>
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:mysql://mysql:3306/excursions"/>
+            <property name="jakarta.persistence.jdbc.user" value="dwes"/>
+            <property name="jakarta.persistence.jdbc.password" value="dwes"/>
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.hbm2ddl.auto" value="validate"/>
+        </properties>
+    </persistence-unit>
+</persistence>

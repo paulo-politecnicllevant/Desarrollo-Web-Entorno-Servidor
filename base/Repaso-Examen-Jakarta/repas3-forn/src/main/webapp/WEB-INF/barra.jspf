@@ -1,0 +1,20 @@
+<%-- La barra de dalt de totes les vistes. Les vistes la inclouen amb <%@ include file="barra.jspf" %>
+     Llegeix la sessió amb sessionScope: el Servlet no li ha de passar res --%>
+<nav>
+    <a href="${pageContext.request.contextPath}/productes">Productes</a>
+    <a href="${pageContext.request.contextPath}/cistella">
+        Cistella (${empty sessionScope.cistella ? 0 : sessionScope.cistella.unitats})
+    </a>
+    <c:choose>
+        <c:when test="${empty sessionScope.usuari}">
+            <a href="${pageContext.request.contextPath}/login">Entrar</a>
+        </c:when>
+        <c:otherwise>
+            Hola, <c:out value="${sessionScope.usuari}"/>
+            <%-- Sortir canvia l'estat: un formulari amb POST, no un enllaç --%>
+            <form action="${pageContext.request.contextPath}/logout" method="post">
+                <button class="secundari">Sortir</button>
+            </form>
+        </c:otherwise>
+    </c:choose>
+</nav>
