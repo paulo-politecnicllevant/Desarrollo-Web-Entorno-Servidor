@@ -37,19 +37,34 @@ public final class ReservaModel {
 
     /**
      * Guarda una reserva nova si és correcta. Torna la llista d'errors: buida si s'ha guardat.
-     * Primer les regles de la reserva tota sola (valida). Després, la que depèn de les reserves guardades:
-     * no hi pot haver dues reserves de la mateixa pista a la mateixa hora.
-     * Si no hi ha cap error, la guarda amb guarda(reserva).
+     * Primer les regles de la reserva tota sola (valida), i després la que depèn de les reserves guardades.
      */
     public synchronized List<String> afegeix(Reserva reserva) {
-        List<String> errors = new ArrayList<>();
-        // PART 1
+        List<String> errors = reserva.valida();
+
+        // Només ho miram si la pista i l'hora són correctes: si no, podrien ser null
+        if (errors.isEmpty() && ocupada(reserva.getPista(), reserva.getHora())) {
+            errors.add("La pista " + reserva.getPista() + " ja està reservada a les " + reserva.getHora() + " h.");
+        }
+
+        if (errors.isEmpty()) {
+            guarda(reserva);
+        }
         return errors;
     }
 
     /** Anul·la una reserva. Torna false si no n'hi havia cap amb aquest id. */
     public synchronized boolean anula(int id) {
         return reserves.removeIf(r -> r.getId() == id);
+    }
+
+    private boolean ocupada(int pista, int hora) {
+        for (Reserva r : reserves) {
+            if (r.getPista() == pista && r.getHora() == hora) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private void guarda(Reserva reserva) {

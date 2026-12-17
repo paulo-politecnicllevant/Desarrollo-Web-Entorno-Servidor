@@ -26,14 +26,19 @@ public class Reserva implements Serializable {
 
     /**
      * Les regles que la reserva ha de complir tota sola. Torna la llista d'errors: si és buida, és correcta.
-     *   - el nom no pot faltar, ni ser buit, ni tenir més de 40 lletres
-     *   - la pista ha de ser la 1 o la 2
-     *   - l'hora ha de ser entre les 9 i les 21 (totes dues incloses)
-     * Recordau que pista i hora poden ser null.
+     * La regla «la pista ja està reservada» no hi és: per saber-ho, cal mirar les altres reserves (ReservaModel).
      */
     public List<String> valida() {
         List<String> errors = new ArrayList<>();
-        // PART 1. Les tres regles
+        if (nom == null || nom.isBlank() || nom.length() > 40) {
+            errors.add("Falta el nom, o té més de 40 lletres.");
+        }
+        if (pista == null || (pista != 1 && pista != 2)) {
+            errors.add("La pista ha de ser la 1 o la 2.");
+        }
+        if (hora == null || hora < 9 || hora > 21) {
+            errors.add("L'hora ha de ser entre les 9 i les 21.");
+        }
         return errors;
     }
 

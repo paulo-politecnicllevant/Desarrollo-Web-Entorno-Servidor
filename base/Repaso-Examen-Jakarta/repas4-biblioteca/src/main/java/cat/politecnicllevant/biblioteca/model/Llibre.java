@@ -1,5 +1,11 @@
 package cat.politecnicllevant.biblioteca.model;
 
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 import java.io.Serializable;
 import java.time.Year;
@@ -7,14 +13,22 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Un llibre de la biblioteca. És un JavaBean.
- * PART B: anotau-lo perquè sigui una entitat de JPA. Mirau sql/biblioteca.sql: la taula, l'id i les columnes.
+ * Un llibre de la biblioteca. És un JavaBean i, amb les anotacions de la part B, també una entitat de JPA.
+ * Les anotacions no molesten gens al DAO de memòria ni al de JDBC: només les llegeix JPA.
  */
+@Entity                         // aquesta classe correspon a una taula
+@Table(name = "llibre")         // quina. Sense això cercaria «Llibre», i a Linux MySQL distingeix les majúscules
 public class Llibre implements Serializable {
 
-    private Integer id;             // Integer: un llibre nou encara no en té (null)
+    @Id                                                     // la clau primària
+    @GeneratedValue(strategy = GenerationType.IDENTITY)     // la genera MySQL (AUTO_INCREMENT)
+    private Integer id;                                     // Integer: un llibre nou encara no en té (null)
+
+    // titol, autor i prestat es diuen igual que la columna: no cal res
     private String titol;
     private String autor;
+
+    @Column(name = "any_edicio")    // aquest no: el camp és any i la columna, any_edicio
     private Integer any;
 
     private boolean prestat;

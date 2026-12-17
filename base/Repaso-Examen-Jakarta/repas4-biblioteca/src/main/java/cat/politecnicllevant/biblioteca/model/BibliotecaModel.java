@@ -1,7 +1,7 @@
 package cat.politecnicllevant.biblioteca.model;
 
 import cat.politecnicllevant.biblioteca.dao.LlibreDao;
-import cat.politecnicllevant.biblioteca.dao.memory.LlibreDaoMemoryImpl;
+import cat.politecnicllevant.biblioteca.dao.jpa.LlibreDaoJpaImpl;
 
 import java.util.List;
 
@@ -19,7 +19,7 @@ public final class BibliotecaModel {
 
     // ── L'única línia que canvia ─ al principi, new LlibreDaoMemoryImpl()
     //    Part A: new LlibreDaoJdbcImpl().   Part B: new LlibreDaoJpaImpl().
-    private final LlibreDao llibreDao = new LlibreDaoMemoryImpl();
+    private final LlibreDao llibreDao = new LlibreDaoJpaImpl();
 
     private BibliotecaModel() {
     }

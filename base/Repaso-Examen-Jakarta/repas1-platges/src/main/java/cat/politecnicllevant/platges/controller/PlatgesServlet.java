@@ -1,8 +1,6 @@
 package cat.politecnicllevant.platges.controller;
 
-import cat.politecnicllevant.platges.model.Platja;
 import cat.politecnicllevant.platges.model.PlatjaModel;
-import jakarta.servlet.ServletConfig;
 import jakarta.servlet.ServletException;
 import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
@@ -10,36 +8,34 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 
 import java.io.IOException;
-import java.util.List;
 
+/**
+ * GET /platges             → totes les platges
+ * GET /platges?municipi=X  → només les del municipi X
+ *
+ * El Servlet no escriu HTML: deixa les dades a la petició (atributs) i fa un forward a la JSP.
+ */
 @WebServlet("/platges")
 public class PlatgesServlet extends HttpServlet {
 
-    private PlatjaModel platjaModel;
+    private static final String VISTA = "/WEB-INF/platges.jsp";
+
+    private PlatjaModel model;
 
     @Override
-    public void init(ServletConfig config) throws ServletException {
-        super.init(config);
-        platjaModel = PlatjaModel.instancia();
+    public void init() {
+        model = PlatjaModel.instancia();
     }
 
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
-        String municipi = req.getParameter("municipi");
+        String municipi = req.getParameter("municipi");     // null si no hi és
 
-        if (municipi.isBlank()){
-            resp.sendError(HttpServletResponse.SC_BAD_REQUEST);
-        }
+        req.setAttribute("platges", model.platges(municipi));
+        req.setAttribute("municipis", model.municipis());
+        req.setAttribute("municipi", municipi);             // perquè el desplegable el mostri triat
 
-        List<Platja> platges = platjaModel.platges(municipi);
-
-        if(platges == null){
-            resp.sendError(HttpServletResponse.SC_BAD_REQUEST);
-        }
-
-        req.setAttribute("platja", platges);
-
-        req.getRequestDispatcher("/WEB-INF/platges.jsp").forward(req, resp);
-
+        // Forward: és la mateixa petició, i la URL del navegador continua essent /platges
+        req.getRequestDispatcher(VISTA).forward(req, resp);
     }
 }

@@ -6,7 +6,7 @@
 <head>
     <meta charset="UTF-8">
     <title><c:out value="${platja.nom}"/></title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/src/main/webapp/estils.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/estils.css">
 </head>
 <body>
 <nav>

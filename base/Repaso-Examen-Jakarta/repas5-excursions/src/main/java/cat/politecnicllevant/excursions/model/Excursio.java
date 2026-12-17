@@ -1,19 +1,32 @@
 package cat.politecnicllevant.excursions.model;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 import java.io.Serializable;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
+import java.util.List;
 
 /**
- * Una excursió del club. És un JavaBean.
- * Si triau JPA, l'heu d'anotar. Les regles (R5) també poden anar aquí, en un mètode valida().
+ * Una excursió del club. És un JavaBean i, amb les anotacions, també una entitat de JPA.
+ * Amb JDBC, les anotacions no fan res: només les llegeix JPA.
  */
+@Entity
+@Table(name = "excursio")
 public class Excursio implements Serializable {
 
     private static final DateTimeFormatter FORMAT_DIA = DateTimeFormatter.ofPattern("dd/MM/yyyy");
 
-    private Integer id;             // null mentre és nova: el posa MySQL (AUTO_INCREMENT)
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)     // AUTO_INCREMENT: la posa MySQL
+    private Integer id;
+
+    // Tots els camps es diuen igual que la seva columna: no cal cap @Column
     private String nom;
     private String zona;
     private LocalDate dia;
@@ -21,6 +34,24 @@ public class Excursio implements Serializable {
     private int inscrits;
 
     public Excursio() {
+    }
+
+    /** Les regles de l'excursió tota sola. Torna la llista d'errors: si és buida, és correcta. */
+    public List<String> valida() {
+        List<String> errors = new ArrayList<>();
+        if (nom == null || nom.isBlank() || nom.length() > 100) {
+            errors.add("Falta el nom, o és massa llarg.");
+        }
+        if (zona == null || zona.isBlank() || zona.length() > 50) {
+            errors.add("Falta la zona, o és massa llarga.");
+        }
+        if (dia == null || !dia.isAfter(LocalDate.now())) {
+            errors.add("El dia ha de ser posterior a avui.");
+        }
+        if (places == null || places < 1 || places > 50) {
+            errors.add("Les places han de ser entre 1 i 50.");
+        }
+        return errors;
     }
 
     public Integer getId() {
